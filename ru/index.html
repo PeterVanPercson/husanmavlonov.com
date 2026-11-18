@@ -199,8 +199,6 @@
     main.page > h1 { text-transform: none !important; }
     .ru-bio { font-size: 16px; line-height: 1.55; color: var(--dim); max-width: 36em; }
     .xp-logo--mono { display: grid; place-items: center; background: #fdfcf8; color: #0a1f3c; text-shadow: none; font-size: 13px; letter-spacing: 0.02em; border-radius: 6px; }
-    .iv-more { margin-top: 14px; font-size: 14.5px; color: var(--dim); }
-    .iv-more a { border-bottom: 1px solid var(--line, rgba(255,255,255,.28)); }
     .aka { margin-top: 8px; font-size: 13px; color: var(--dimmer); line-height: 1.6; }
     .aka a { border-bottom: 1px solid var(--line, rgba(255,255,255,.28)); }
 
@@ -209,6 +207,7 @@
     .xp {
       /* right under the socials, one step more air than the socials get */
       margin-top: 30px;
+      padding-bottom: 40px;
     }
     .section-label {
       font-variant-caps: all-small-caps;
@@ -263,28 +262,6 @@
     }
     .xp-more:hover { background: rgba(63, 128, 183, 1); }
     .xp-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-    /* ===== interviews: underlined title (year), one per line ===== */
-    .iv { margin-top: 30px; padding-bottom: 40px; }
-    .iv-list {
-      padding-left: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-size: 15.5px;
-      line-height: 1.45;
-      color: var(--dim);
-    }
-    .iv-list li::marker { color: var(--dimmer); }
-    .iv-list a {
-      color: var(--fg);
-      border-bottom: 1px solid var(--line-strong);
-      padding-bottom: 1px;
-      transition: color 0.2s ease;
-    }
-    .iv-list a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-    .iv-list .iv-also { font-variant-caps: all-small-caps; letter-spacing: 0.04em; font-size: 13.5px; color: var(--dimmer); }
-    .iv-list .iv-also a { color: var(--dimmer); border-bottom-color: var(--line); }
 
     /* telegram request — a small transparent panel over the wallpaper.
        Deliberately light: a thin edge, a little blur so the type stays readable
@@ -422,8 +399,6 @@
     @media (max-width: 700px) {
       .page { margin: 10vh auto 30px; padding: 26px 20px 24px; border-radius: 14px; }
       .xp { margin-top: 24px; }
-      .iv { margin-top: 24px; padding-bottom: 32px; }
-      .iv-list { font-size: 14.5px; }
       .xp-list { gap: 22px; }
       .xp-row { grid-template-columns: 40px 1fr; gap: 0 14px; }
       .xp-logo { width: 40px; height: 40px; }
@@ -433,7 +408,7 @@
       .xp-when { font-size: 12px; letter-spacing: 0.03em; }
     }
     @media (prefers-reduced-motion: reduce) {
-      html, body, h1, .meta-line a.powell, .socials a, .xp-logo, .xp-name a, .xp-more, .iv-list a { transition: none; }
+      html, body, h1, .meta-line a.powell, .socials a, .xp-logo, .xp-name a, .xp-more { transition: none; }
       .ob-disc { transition: none; }
       .ob.is-pressed { transform: none; }
     }
@@ -557,14 +532,6 @@ try{if(sessionStorage.getItem('hm-bg'))document.documentElement.classList.add('b
       </ul>
     </section>
 
-    <section class="iv" id="interviews" aria-labelledby="ivTitle">
-      <h2 class="section-label" id="ivTitle">интервью</h2>
-      <ul class="iv-list">
-        <li><a href="https://limon.kg/ru/news:86646" target="_blank" rel="noopener">Интервью Limon Media</a> (2026)</li>
-        <li><a href="https://www.youtube.com/watch?v=57iL2J-NsNU" target="_blank" rel="noopener">«США — не единственный вариант», UNLOCK Admissions</a> (2025)</li>
-      </ul>
-      <p class="iv-more"><a href="/press/">вся пресса &rarr;</a></p>
-    </section>
 
     <p class="aka"><a href="/" hreflang="en" lang="en">english</a> · также <span lang="en">husan mavlonov</span> · <span lang="uz-Latn">xusan mavlonov</span> · <span lang="uz-Cyrl">ҳусан мавлонов</span></p>
   </main>
