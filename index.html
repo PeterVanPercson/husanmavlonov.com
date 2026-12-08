@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <script>try{if(localStorage.getItem('hm-ink')==='light')document.documentElement.setAttribute('data-ink','light')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Husan Mavlonov</title>
   <meta name="description" content="Husan Mavlonov — co-founder &amp; CEO of Defex Robotics. Ex-researcher at the University of Michigan and Shanghai Jiao Tong University. Building industrial robots for connectors in San Francisco." />
@@ -11,8 +10,8 @@
   <link rel="alternate" hreflang="ru" href="https://husanmavlonov.com/ru/" />
   <link rel="alternate" hreflang="x-default" href="https://husanmavlonov.com/" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light" />
   <meta name="author" content="Husan Mavlonov" />
   <meta name="keywords" content="Husan Mavlonov, Хусан Мавлонов, Xusan Mavlonov, defex, BuildCored, Tashkent, industrial robots, connector robots, edge AI, computer vision, NVIDIA Jetson, Defex Robotics, Non-Trivial Fellow, UM-SJTU, Хусан Мавлонов Defex, Хусан Мавлонов робототехника, Ҳусан Мавлонов" />
   <meta property="og:title" content="Husan Mavlonov" />
@@ -48,19 +47,6 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="shortcut icon" href="/favicon.ico" />
-  <!-- Self-hosted fonts: preload both above-the-fold faces, inline @font-face below. font-display:optional = no flash/swap. -->
-  <link rel="preload" href="/fonts/ebgaramond-sc.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- SF backdrop: preload only the one variant this viewport will actually paint -->
-  <style>
-    /* real faces (font-display:optional = paints real font at first paint or never swaps mid-view) */
-    /* EB Garamond, built from the upstream variable font (wght 400-500, latin) so smcp/c2sc survive; Google's CSS subset drops them and small caps get faked */
-    @font-face{font-family:'EB Garamond';font-style:normal;font-weight:400 500;font-display:optional;src:url(/fonts/ebgaramond-sc.woff2) format('woff2')}
-    /* metric-matched fallbacks (computed from font x-height tables) — fallback occupies identical space, so a slow-load fallback paint causes NO reflow/"pop" between navigations */
-    @font-face{font-family:'Newsreader';font-style:normal;font-weight:400 500;font-display:optional;src:url(/fonts/newsreader-latin.woff2) format('woff2')}
-    @font-face{font-family:'Serif Fallback';src:local('Iowan Old Style'),local('Georgia');size-adjust:94%;ascent-override:98%;descent-override:26%;line-gap-override:0%}
-    @font-face{font-family:'Garamond Fallback';src:local('Georgia');size-adjust:83%;ascent-override:121%;descent-override:36%;line-gap-override:0%}
-  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,7 +69,7 @@
       "image": "https://husanmavlonov.com/husan-mavlonov.jpg",
       "email": "husanmavlonov79@gmail.com",
       "jobTitle": "Co-founder & CEO, Defex Robotics",
-      "description": "Co-founder & CEO of Defex Robotics. Ex-researcher at the University of Michigan and Shanghai Jiao Tong University. Co-founder of BuildCored. Tashkent → Istanbul → Shanghai → San Francisco. Building industrial robots for connectors.",
+      "description": "Co-founder & CEO of Defex Robotics (YC W27). Former researcher at Shanghai Jiao Tong University and the University of Michigan.",
       "nationality": {
         "@type": "Country",
         "name": "Uzbekistan"
@@ -95,13 +81,13 @@
       "alumniOf": [
         {
           "@type": "CollegeOrUniversity",
-          "name": "University of Michigan – Shanghai Jiao Tong Joint Institute",
-          "url": "https://www.ji.sjtu.edu.cn/"
+          "name": "Shanghai Jiao Tong University",
+          "url": "https://en.sjtu.edu.cn/"
         },
         {
           "@type": "CollegeOrUniversity",
-          "name": "Fudan University",
-          "url": "https://www.fudan.edu.cn/"
+          "name": "University of Michigan",
+          "url": "https://umich.edu/"
         }
       ],
       "knowsLanguage": [
@@ -239,990 +225,136 @@
       },
       "primaryImageOfPage": "https://husanmavlonov.com/og.png?v=2",
       "datePublished": "2026-04-01",
-      "dateModified": "2026-10-03",
+      "dateModified": "2026-12-08",
       "inLanguage": "en"
     }
   ]
 }
   </script>
   <style>
-    /* Stripped to the bone on purpose: name, one line, socials. The backdrop and
-       the ink tokens live in /glass.css — this file only sets the base palette
-       (which glass.css overrides inside .glass) and lays out three elements. */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #3d7cb4;
-      --fg: #e8e6df;
-      --dim: #908b83;
-      --dimmer: #3a3835;
-      --accent: #a8aeb4;
-      --text: 'EB Garamond', 'Garamond Fallback', Georgia, serif;
-      --display: 'Newsreader', 'Serif Fallback', 'Iowan Old Style', Georgia, serif;
-    }
-
-    html, body {
-      min-height: 100%;
-      overflow-x: hidden;        /* the wallpaper is fixed; the experience rows scroll over it */
-      background: var(--bg);
-      color: var(--fg);
-      font-family: var(--text);
-      min-height: 100vh;
-      min-height: 100dvh;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-      transition: background 0.4s ease, color 0.4s ease;
-    }
-    ::selection { background: var(--accent); color: var(--bg); }
-
-    /* every underline on this page is a border-bottom we draw ourselves */
-    a { color: inherit; text-decoration: none; }
-
-    .page {
-      max-width: 720px;
-      /* the block sits in the open blue band up top — not the edge, not the middle */
-      margin: 14vh auto 46px;
-      padding: 34px 38px 32px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      position: relative;
-      z-index: 2;
-      border-radius: 18px;
-    }
-
-
-    h1 {
-      font-family: var(--display);
-      font-size: clamp(38px, 5.8vw, 64px);
-      font-weight: 400;
-      letter-spacing: -0.012em;
-      line-height: 1.02;
-      color: var(--fg);
-      transition: color 0.4s ease;
-    }
-
-    .meta-line {
-      font-variant-caps: all-small-caps;
-      letter-spacing: 0.04em;
-      font-size: 13.5px;
-      color: var(--dim);
-      line-height: 1.6;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 4px 8px;
-      margin-top: -2px;
-    }
-    .meta-line > span { white-space: nowrap; }
-    .role-line { color: var(--fg); margin-top: -6px; font-variant-caps: normal; font-size: 15.5px; letter-spacing: 0.01em; }
-    @media (max-width: 560px) { .role-line { font-size: 14.5px; flex-direction: column; gap: 2px; } .role-line .sep { display: none; } }
-    .sep { color: var(--dimmer); }
-
-    /* Powell.st — the one link in the meta line, so it needs to read as one.
-       Colour-only transition: Chromium keeps a stale var() on a border-color
-       that is mid-transition, which left the other theme's tint after a toggle. */
-    .meta-line a.powell {
-      color: var(--fg);
-      border-bottom: 1px solid var(--dimmer);
-      padding-bottom: 1px;
-      transition: color 0.2s ease;
-    }
-    .meta-line a.powell:hover { color: var(--accent); border-bottom-color: var(--accent); }
-
-    .socials {
-      margin-top: 12px;
-      font-variant-caps: all-small-caps;
-      letter-spacing: 0.04em;
-      font-size: 13.5px;
-      line-height: 1.6;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 4px 8px;
-      color: var(--dimmer);
-    }
-    .socials a {
-      color: var(--dimmer);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    .socials a:hover { color: var(--fg); }
-    /* the telegram caveat rides along at the same size, one step quieter */
-    .socials .note { opacity: 0.72; }
-    /* the name keeps its capitals; everything else stays lowercase */
-    main.page > h1 { text-transform: none !important; }
-    .xp-logo--mono { display: grid; place-items: center; background: #fdfcf8; color: #0a1f3c; text-shadow: none; font-size: 13px; letter-spacing: 0.02em; border-radius: 6px; }
-
-
-    /* ===== experience: logo on the left, company, role and dates, one line ===== */
-    .xp {
-      /* right under the socials, one step more air than the socials get */
-      margin-top: 30px;
-      padding-bottom: 40px;
-    }
-    .section-label {
-      font-variant-caps: all-small-caps;
-      letter-spacing: 0.04em;
-      font-size: 13.5px;
-      font-weight: 400;
-      line-height: 1.6;
-      color: var(--dimmer);
-      margin-bottom: 26px;
-    }
-    .xp-list { list-style: none; display: flex; flex-direction: column; gap: 26px; }
-    .xp-row {
-      display: grid;
-      grid-template-columns: 44px 1fr;
-      gap: 0 18px;
-      align-items: start;
-    }
-    .xp-logo {
-      width: 44px; height: 44px;
-      margin-top: 2px;
-      border-radius: 0;
-      overflow: hidden;
-      background: #fff;
-      transition: transform 0.2s ease;
-    }
-    .xp-logo img { display: block; width: 100%; height: 100%; }
-    a.xp-logo:hover { transform: translateY(-2px); }
-    .xp-name { font-size: 16px; font-weight: 500; line-height: 1.3; color: var(--fg); }
-    .xp-name a { transition: color 0.2s ease; }
-    .xp-name a:hover { color: var(--accent); }
-    .xp-when { font-variant-caps: all-small-caps; letter-spacing: 0.04em; font-size: 13px; line-height: 1.5; color: var(--dimmer); }
-    .xp-when span { white-space: nowrap; }   /* role and dates each wrap as a unit */
-    .xp-what { margin-top: 2px; font-size: 14.5px; line-height: 1.45; color: var(--dim); }
-    /* first four rows show; the rest open from the button under the list */
-    .xp-list.is-collapsed .xp-row:nth-child(n+5) { display: none; }
-    .xp-more[hidden] { display: none; }
-    /* collapse/expand: the rows turn to dust (or gather from it) on a canvas laid over them */
-    .xp-list.is-vanishing { position: relative; overflow: clip; }
-    .xp-dust { position: absolute; pointer-events: none; z-index: 2; }
-    .xp-more {
-      margin-top: 22px;
-      font: inherit;
-      font-variant-caps: all-small-caps;
-      letter-spacing: 0.04em;
-      font-size: 13.5px;
-      line-height: 1.6;
-      color: var(--fg);
-      /* a small square of the painting's own sky blue, so the word lifts off the city */
-      background: rgba(72, 139, 192, 0.9);
-      border: 0;
-      border-radius: 0;
-      padding: 3px 10px;
-      cursor: pointer;
-      transition: background-color 0.2s ease;
-    }
-    .xp-more:hover { background: rgba(63, 128, 183, 1); }
-    .xp-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-    /* telegram request — a small transparent panel over the wallpaper.
-       Deliberately light: a thin edge, a little blur so the type stays readable
-       on cloth or cloud, and nothing else. */
-    .tg-pop[hidden] { display: none; }   /* a display rule beats the hidden attribute */
-    .tg-pop {
-      position: fixed;
-      inset: 0;
-      z-index: 10;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      background: rgba(10, 16, 8, 0.28);
-    }
-    body.light .tg-pop { background: rgba(6, 30, 62, 0.24); }
-
-    .tg-card {
-      /* the panel sits OUTSIDE .page.glass, so it does not inherit the ink
-         tokens glass.css defines there — it carries its own light ink, which is
-         what a dark translucent card needs in either wallpaper */
-      --fg: #f8f7f2;
-      --dim: #e9ede4;
-      --dimmer: #b6c2ac;
-      position: relative;
-      width: 100%;
-      max-width: 268px;
-      padding: 18px 18px 16px;
-      border: 1px solid rgba(255, 255, 255, 0.30);
-      border-radius: 12px;
-      background: rgba(18, 26, 14, 0.42);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-      font-variant-caps: all-small-caps;
-      letter-spacing: 0.04em;
-      font-size: 13.5px;
-      color: var(--fg);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    body.light .tg-card {
-      background: rgba(10, 44, 92, 0.38);
-      --dim: #e7ecf4;
-      --dimmer: #bccbe0;
-    }
-
-    .tg-title { color: var(--dim); letter-spacing: 0.02em; }
-    .tg-x {
-      position: absolute;
-      top: 6px; right: 9px;
-      font: inherit;
-      font-size: 16px;
-      line-height: 1;
-      background: none;
-      border: 0;
-      padding: 2px 4px;
-      color: var(--dimmer);
-      cursor: pointer;
-    }
-    .tg-x:hover { color: var(--fg); }
-
-    #tgForm { display: flex; flex-direction: column; gap: 10px; }
-    .tg-card .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-    .tg-card input:not(.hp) {
-      font: inherit;
-      color: var(--fg);
-      background: none;
-      border: 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.32);
-      padding: 5px 2px;
-      border-radius: 0;
-      width: 100%;
-    }
-    .tg-card input:not(.hp) { font-variant-caps: normal; letter-spacing: 0; }
-    .tg-card input::placeholder { color: var(--dimmer); }
-    .tg-card input:focus { outline: none; border-bottom-color: var(--fg); }
-    .tg-send {
-      font: inherit;
-      align-self: flex-start;
-      margin-top: 2px;
-      color: var(--fg);
-      background: none;
-      border: 1px solid rgba(255, 255, 255, 0.34);
-      border-radius: 999px;
-      padding: 5px 14px;
-      cursor: pointer;
-      transition: border-color 0.2s ease;
-    }
-    .tg-send:hover { border-color: var(--fg); }
-    .tg-msg { color: var(--dimmer); min-height: 1em; }
-    .tg-msg.ok { color: var(--fg); }
-    .tg-card input:focus-visible,
-    .tg-send:focus-visible,
-    .tg-x:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-    /* smooth caret: the native one is hidden and a 1.5px bar springs to the new spot */
-    .si { position: relative; display: block; }
-    .si input { caret-color: transparent; }
-    .si-caret {
-      position: absolute; left: 0; top: 50%;
-      width: 1.5px; height: 1.05em; margin-top: -0.55em;
-      background: var(--fg); border-radius: 1px;
-      pointer-events: none; opacity: 0; will-change: transform;
-    }
-    .si-caret.on { opacity: 1; animation: si-blink 1.06s steps(1) 0.5s infinite; }
-    .si-caret.moving { animation: none; }
-    @keyframes si-blink { 50% { opacity: 0; } }
-    .si-measure { position: absolute; visibility: hidden; white-space: pre; left: 0; top: 0; pointer-events: none; }
-
-
-    /* ===== origin fill: every link is an invisible button until the pointer arrives.
-       White grows from the exact point the cursor came in and drains back out
-       through the point where it leaves (ported from the OriginButton component).
-       The fill box bleeds past the text, so nothing in the layout moves. */
-    .ob { position: relative; isolation: isolate; -webkit-tap-highlight-color: transparent; }
-    .ob-fill { position: absolute; inset: -3px -7px -2px; z-index: -1; overflow: hidden; pointer-events: none; }
-    .ob-disc {
-      position: absolute;
-      left: 0; top: 0; width: 0; height: 0;
-      border-radius: 50%;
-      background: #fdfcf8;
-      transform: translate(-50%, -50%) scale(0);
-      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .ob.is-lit .ob-disc { transform: translate(-50%, -50%) scale(1); }
-    .ob.is-lit, .ob.is-lit * { color: #0a1f3c !important; text-shadow: none !important; }
-    a.ob.ob, button.ob.ob { transition: color 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, transform 0.15s ease; }
-    .ob.is-pressed { transform: scale(0.985); }
-    /* a row with a link is one card: the white logo tiles melt into the fill */
-    .xp-row.ob { transition: transform 0.15s ease; }
-    .xp-row.ob--link { cursor: pointer; }
-    .xp-row.ob .ob-fill { inset: -12px -16px; }
-    .xp-row.ob .xp-name a, .xp-row.ob .xp-when, .xp-row.ob .xp-what { transition: color 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
-    .xp-row.ob.is-lit .xp-when, .xp-row.ob.is-lit .xp-what { color: #4b5b70 !important; }
-    .xp-more .ob-fill { inset: 0; }
-    /* the two section words sit on their own white chip; hover flips them to ink */
-    .section-label { width: fit-content; padding: 1px 8px; background: #fdfcf8; color: #0a1f3c; text-shadow: none; }
-    .section-label.ob .ob-fill { inset: 0; }
-    .ob--ink .ob-disc { background: #0a1f3c; }
-    .ob.ob--ink.is-lit, .ob.ob--ink.is-lit * { color: #fdfcf8 !important; }
-
-    a:focus-visible, .socials a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    @media (max-width: 700px) {
-      .page { margin: 10vh auto 30px; padding: 26px 20px 24px; border-radius: 14px; }
-      .xp { margin-top: 24px; }
-      .xp-list { gap: 22px; }
-      .xp-row { grid-template-columns: 40px 1fr; gap: 0 14px; }
-      .xp-logo { width: 40px; height: 40px; }
-      .xp-what { font-size: 14px; }
-      /* small caps run wide; at 17px the meta and socials rows each broke onto two lines */
-      .meta-line, .socials, .section-label { font-size: 12.5px; letter-spacing: 0.03em; }
-      .xp-when { font-size: 12px; letter-spacing: 0.03em; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html, body, h1, .meta-line a.powell, .socials a, .xp-logo, .xp-name a, .xp-more { transition: none; }
-      .ob-disc { transition: none; }
-      .ob.is-pressed { transform: none; }
-    }
-
-  </style>
-  <!-- shared backdrop + ink tokens; loaded LAST so it wins over the inline styles -->
-  <link rel="stylesheet" href="/glass.css?v=20">
+body{color:#333;max-width:520px;margin:2em auto;padding:0 1em;font-family:Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5}
+h1{margin:0 0 1em;font-size:1.4em}
+h2{margin:2em 0 .5em;font-size:1em}
+ul li{margin-bottom:.4em}
+img.headshot{float:right;width:130px;height:130px;margin:0 0 .5em 1em}
+#tgForm input,#tgForm button{font:inherit}
+#tgForm .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media (max-width:600px){body{font-size:15px}img.headshot{float:none;margin:0 0 1em;display:block}}
+</style>
 </head>
 <body>
-<script>/* pre-paint: apply saved theme + skip the backdrop fade after the first load,
-   so navigating between pages never re-flashes the (identical) backdrop */
-try{if(sessionStorage.getItem('hm-bg'))document.documentElement.classList.add('bg-instant');else sessionStorage.setItem('hm-bg','1')}catch(e){}</script>
-  <!--
-    Hi. If you're reading the source, you're the kind of person I want to build with.
-    → husanmavlonov79@gmail.com
-  -->
+<img class="headshot" src="/husan-mavlonov.jpg" alt="Husan Mavlonov" width="240" height="240" decoding="async">
+<h1>Husan Mavlonov</h1>
+<p>Husan Mavlonov is an Uzbek entrepreneur and researcher based in San Francisco. He is the co-founder and CEO of <a href="https://defexrobotics.com/" target="_blank" rel="noopener noreferrer">Defex Robotics</a> (YC W27), which builds industrial robots for connectors. He started the company with his twin brother, Hasan Mavlonov, its CTO.</p>
+<p>In November 2026 Defex Robotics was accepted into Y Combinator's Winter 2027 batch, reported by UzDaily as the third Uzbek startup to join Y Combinator. On December 3, 2026, President Shavkat Mirziyoyev named the company and its founders in a speech on Uzbekistan's digital economy. The story was carried by the national news agency UzA, national television, Kun.uz and Daryo, and by outlets in Kazakhstan, Kyrgyzstan, Azerbaijan, Russia and China.</p>
+<p>Before Defex he was a researcher at Shanghai Jiao Tong University and a student and researcher at the University of Michigan through the UM&ndash;SJTU dual degree, which he left to build the company. Earlier he worked on lithium-ion battery materials at &Ccedil;anakkale Onsekiz Mart University and the Arifov Institute. He has spoken at Humanoids Summit Silicon Valley, the AGI Society in San Francisco and Boston Robot Hackers, and judges hackathons. He runs a Telegram channel for more than 1,500 engineers.</p>
 
-  <!-- backdrop — decorative only, hence no alt text anywhere near it -->
-  <div class="bg-plate" aria-hidden="true"></div>
-  
-  <div class="bg-scrim" aria-hidden="true"></div>
-  <script>/* SKY BACKDROP — reveal on load. The plate is a pure gradient, so the probe
-     resolves immediately; without this the plate and the drifters stay at opacity 0. */
-  (function () {
-    var plate = document.querySelector('.bg-plate');
-    if (!plate) return;
-    function ready() { document.body.classList.add('bg-ready'); }
-    var m = getComputedStyle(plate).backgroundImage.match(/url\(["']?([^"')]+)["']?\)/);
-    if (!m) { ready(); return; }
-    var img = new Image();
-    img.onload = img.onerror = ready;
-    img.src = m[1];
-    if (img.complete) ready();
-  })();</script>
+<h2>Facts</h2>
+<ul>
+<li><strong>Born.</strong> Tashkent, Uzbekistan</li>
+<li><strong>Education.</strong> Shanghai Jiao Tong University; University of Michigan (UM&ndash;SJTU dual degree)</li>
+<li><strong>Occupation.</strong> Entrepreneur, Researcher</li>
+<li><strong>Known for.</strong> Co-Founder &amp; CEO of Defex Robotics (YC W27)</li>
+<li><strong>Based in.</strong> San Francisco, California</li>
+<li><strong>Languages.</strong> Uzbek, Russian, English, Mandarin</li>
+</ul>
 
-  <main class="page glass" id="top">
+<h2>Recognition</h2>
+<ul>
+<li><a href="https://t.me/Press_Secretary_Uz/8346" target="_blank" rel="noopener noreferrer">Named by the President of Uzbekistan, Shavkat Mirziyoyev, in his December 3, 2026 speech</a></li>
+<li><a href="https://www.uzdaily.uz/en/defex-robotics-becomes-third-uzbek-startup-accepted-by-yc/" target="_blank" rel="noopener noreferrer">Y Combinator, Winter 2027 batch (Defex Robotics)</a></li>
+<li><a href="https://humanoidssummit.com/silicon-valley-2026-agenda" target="_blank" rel="noopener noreferrer">Speaker, Humanoids Summit Silicon Valley 2026</a></li>
+<li><a href="https://luma.com/lq654fq4" target="_blank" rel="noopener noreferrer">Featured speaker, AGI Society, San Francisco chapter</a></li>
+<li><a href="https://bostonrobothackers.com/news/25-yun-chang-talk-announcement.html" target="_blank" rel="noopener noreferrer">Speaker, Boston Robot Hackers</a></li>
+<li><a href="https://cosmohacks.com/" target="_blank" rel="noopener noreferrer">Judge, Cosmo Hacks 2026</a></li>
+<li><a href="https://www.wemakedevs.org/hackathons/ptc/judges" target="_blank" rel="noopener noreferrer">Judge, WeMakeDevs Patch the Conference hackathon</a></li>
+</ul>
 
-    <h1>Husan Mavlonov</h1>
+<h2>Positions</h2>
+<ul>
+<li><strong>Co-Founder &amp; CEO</strong>, <a href="https://defexrobotics.com/" target="_blank" rel="noopener noreferrer">Defex Robotics</a> (present). Industrial robots for connectors. Y Combinator W27.</li>
+<li><strong>Student &amp; Researcher</strong>, <a href="https://umich.edu/" target="_blank" rel="noopener noreferrer">University of Michigan</a> (2025&ndash;2026). UM&ndash;SJTU dual degree. Left to build Defex.</li>
+<li><strong>Researcher</strong>, <a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Jiao Tong University</a> (2026). Optical diagnostics in Prof. David Hung&rsquo;s lab.</li>
+<li><strong>Research Scholar</strong>, <a href="https://www.lumiere-education.com/" target="_blank" rel="noopener noreferrer">Lumiere Education</a> (2026). Meta-analysis of 80 battery-AI datasets.</li>
+<li><strong>Researcher</strong>, <a href="https://www.comu.edu.tr/" target="_blank" rel="noopener noreferrer">Çanakkale Onsekiz Mart University</a> (2024&ndash;2025). Polymer electrolytes for lithium-ion batteries.</li>
+<li><strong>Research Assistant</strong>, <a href="https://iplt.uz/en/homepage/" target="_blank" rel="noopener noreferrer">Arifov Institute of Ion-Plasma and Laser Technologies</a> (2024). Lithium-ion battery materials. Physics workshop for 250+ students.</li>
+<li><strong>Co-Founder</strong>, Brand Center (2021&ndash;2022). Clothing shop. $250K ARR in two months.</li>
+</ul>
 
-    <p class="meta-line role-line">
-      <span>ceo @ <a class="powell" href="https://defexrobotics.com/" target="_blank" rel="noopener">defex robotics</a></span>
-      <span class="sep" aria-hidden="true">|</span>
-      <span>ex-researcher at umich and shanghai jiao tong</span>
-    </p>
+<h2>President of Uzbekistan, Dec 3, 2026</h2>
+<p>In his Dec 3, 2026 speech, President Shavkat Mirziyoyev named the four Uzbek startups accepted into Y Combinator, including Defex Robotics of Hasan and Husan Mavlonov.</p>
+<ul><li>Press Secretary of the President, Sherzod Asadov, summary of the President's speech naming Defex Robotics of Hasan and Husan Mavlonov, Dec 3, 2026, 42K views: <a href="https://t.me/Press_Secretary_Uz/8346" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzA, the national news agency, Dec 3, 2026: <a href="https://uza.uz/oz/posts/yoshlarimiz-yaratgan-4-ta-startap-ilk-bor-dunyoning-nufuzli-akseleratori-y-combinator-dasturiga-qabul-qilindi_950074" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://uza.uz/uz/posts/yoshlarimiz-yaratgan-4-ta-startap-ilk-bor-dunyoning-nufuzli-akseleratori-y-combinator-dasturiga-qabul-qilindi_950073" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a>, <a href="https://t.me/uza_uz/137676" target="_blank" rel="noopener noreferrer">Telegram</a></li><li>Kun.uz, Dec 3, 2026: <a href="https://kun.uz/news/2026/12/03/har-bir-mahalladan-kamida-bitta-startap-loyihasi-amalga-oshiriladi-63395" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://kun.uz/kr/news/2026/12/03/har-bir-mahalladan-kamida-bitta-startap-loyihasi-amalga-oshiriladi-63395" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li><li>Xalq so'zi, state newspaper, Dec 3, 2026: <a href="https://xs.uz/uz/news/-e8d81efd" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>UzDaily, Dec 3, 2026: <a href="https://www.uzdaily.uz/en/mirziyoyev-targets-20bn-in-investment-for-digital-sector/" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://www.uzdaily.uz/ru/mirziioev-postavil-tsel-privlech-20-mlrd-v-tsifrovuiu-otrasl/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Podrobno.uz, Dec 3, 2026: <a href="https://podrobno.uz/cat/tehnp/uzbekistan-otpravit-tysyachu-it-spetsialistov-v-kremnievuyu-dolinu/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>tafs.uz, Dec 3, 2026: <a href="https://tafs.uz/en/2026/12/03/four-startups-from-uzbekistan-accepted-into-y-combinator-accelerator-for-the-first-time" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://tafs.uz/ru/2026/12/03/chetyre-startapa-iz-uzbekistana-vpervye-prinyaty-v-akselerator-y-combinator" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://tafs.uz/uz/2026/12/03/ozbekistondan-tort-startap-ilk-bor-y-combinator-akseleratoriga-qabul-qilindi" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>Youth Affairs Agency, its director Alisher Sadullaev, Ministry of Digital Technologies and IT Park on Telegram, Dec 3, 2026: <a href="https://t.me/yoshlaragentligi/19532" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/alisher_sadullaev/6081" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/mitcuz/25787" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/itpark_uz/22255" target="_blank" rel="noopener noreferrer">Post 4</a></li><li>anhor.uz and zamon.uz, Dec 3, 2026: <a href="https://anhor.uz/uzl/news/it-park-rezidentlar-soliqlardan-ozod" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://zamon.uz/uz/2026/12/03/it-park-rezidentlariga-yengillik-cekka-hududlardagi-kompaniyalar-soliq-tolamaydi" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>president.uz, official photos with the Defex Robotics card on the Y Combinator wall, Dec 3, 2026: <a href="https://president.uz/en/lists/view/9912" target="_blank" rel="noopener noreferrer">Photos</a></li><li>UZREPORT TV, report from the event, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=yuugu8e0mLU" target="_blank" rel="noopener noreferrer">Watch</a></li><li>President's press service, photo album with the Defex Robotics card on the Y Combinator wall, Dec 3, 2026, 59.7K views: <a href="https://t.me/shmirziyoyev/37806" target="_blank" rel="noopener noreferrer">Post</a></li><li>President's press service, video from the AloqaBank startup presentation, Dec 3, 2026, 7K views: <a href="https://www.youtube.com/watch?v=Y1kX6i5fVtQ" target="_blank" rel="noopener noreferrer">Watch</a></li><li>O'zbekiston 24, video from the startup presentation, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=g8fvxujdQ1Q" target="_blank" rel="noopener noreferrer">Watch</a></li><li>Yoshlar Ventures and StartupBase on Telegram, Dec 3, 2026: <a href="https://t.me/yoshlarventures/2447" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/startupbaseuz/9461" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Press Secretary of the President on Instagram, 150K followers, Dec 3, 2026: <a href="https://www.instagram.com/p/DgfUx32G4gJ/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Zamon.uz and Anhor.uz, other language editions, Dec 3, 2026: <a href="https://zamon.uz/ru/2026/12/03/lgoty-dlya-rezidentov-it-parka-kompanii-v-otdalennyh-regionah-ne-budut-platit-nalogi" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://zamon.uz/uz-cyrl/2026/12/03/it-park-rezidentlariga-engillik-chekka-ududlardagi-kompaniyalar-soli-tlamajdi" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a>, <a href="https://zamon.uz/en/2026/12/03/relief-for-it-park-residents-companies-in-the-cekka-areas-will-not-pay-taxes" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://anhor.uz/uz/news/olis-tumanlarda-faoliyat-yurituvchi-it-park-rezidentlari-barcha-soliqlardan-ozod-etiladi" target="_blank" rel="noopener noreferrer">Anhor Cyrillic</a></li><li>Daryo, feature on Hasan and Husan Mavlonov, "Uzbek brothers turned down \$2 million for Y Combinator", Dec 4, 2026: <a href="https://daryo.uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://daryo.uz/uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a>, <a href="https://t.me/Daryo/139871" target="_blank" rel="noopener noreferrer">Telegram (534K subscribers)</a></li><li>Kun.uz, Russian, Dec 4, 2026: <a href="https://kun.uz/ru/news/2026/12/04/budet-realizovan-proekt-odin-startap-v-kazhdoy-makhalle-63439" target="_blank" rel="noopener noreferrer">Article</a>, <a href="https://t.me/kunuzru/75361" target="_blank" rel="noopener noreferrer">Telegram (78K subscribers)</a></li><li>"The President recognized the startups of Beknazar Abdikamalov and Hasan Mavlonov": Alisher Sadullaev (214K subscribers), Pressuzb, PRESSUZ, Fergana Startup Ambassadors, Dec 4, 2026: <a href="https://t.me/alisher_sadullaev/6090" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/pressuzb/8190" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/pressuz/9467" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/Fergana_Startup_Community/368" target="_blank" rel="noopener noreferrer">Post 4</a></li><li>Birja newspaper and tafs.uz IT Park article, Dec 3-4, 2026: <a href="https://www.gazetabirja.uz/89072-12-04-budet-realizovan-proekt-odin-startap-v-kazhdoj-mahalle.html" target="_blank" rel="noopener noreferrer">Birja, Russian</a>, <a href="https://tafs.uz/en/2026/12/03/it-park-residents-in-remote-districts-are-exempt-from-all-taxes" target="_blank" rel="noopener noreferrer">tafs, English</a>, <a href="https://tafs.uz/ru/2026/12/03/rezidenty-it-park-v-otdalyonnyh-rayonah-osvobozhdayutsya-ot-vseh-nalogov" target="_blank" rel="noopener noreferrer">tafs, Russian</a>, <a href="https://tafs.uz/uz/2026/12/03/it-park-azolari-chekka-tumanlarda-barcha-soliqlardan-ozod-etiladi" target="_blank" rel="noopener noreferrer">tafs, Uzbek</a></li><li>Spot.uz, "according to the President", Defex Robotics of Hasan and Husan Mavlonov from Tashkent, Dec 4, 2026: <a href="https://www.spot.uz/oz/2026/12/04/y-combinator/" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://www.spot.uz/ru/2026/12/04/y-combinator/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Times of Central Asia, Dec 4, 2026: <a href="https://timesca.com/uzbekistan-ai-industry-digital-investment/" target="_blank" rel="noopener noreferrer">English</a></li><li>tafs.uz, "Mirziyoyev reported that four startups from Uzbekistan, including Defex Robotics...", Dec 4, 2026: <a href="https://tafs.uz/en/2026/12/04/uzbekistanda-har-bir-mahallaga-bitta-startap-loyihasini-ishga-tushirish-rejalashtirilmoqda" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://tafs.uz/ru/2026/12/04/v-uzbekistane-planiruyut-zapustit-proekt-odin-startap-v-kazhdoy-mahalle" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://tafs.uz/uz/2026/12/04/ozbekistonda-har-bir-mahallada-bitta-startap-loyihasi-ishga-tushirilishi-rejalashtirilmoqda" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>effect.uz, "The President recognized the startups of young Uzbeks accepted into Y Combinator", Dec 4, 2026: <a href="https://effect.uz/uz/news/prezident-y-combinatorga-qabul-qilingan-ozbekistonlik-yoslarning-startaplarini-etirof-etdi" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://effect.uz/en/news/prezident-y-combinatorga-qabul-qilingan-ozbekistonlik-yoslarning-startaplarini-etirof-etdi" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://effect.uz/ru/news/prezident-y-combinatorga-qabul-qilingan-ozbekistonlik-yoslarning-startaplarini-etirof-etdi" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://effect.uz/oz/news/prezident-y-combinatorga-qabul-qilingan-ozbekistonlik-yoslarning-startaplarini-etirof-etdi" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a>, <a href="https://t.me/effectuz/101076" target="_blank" rel="noopener noreferrer">Telegram</a></li><li>UzDaily, Uzbek Cyrillic edition naming Hasan and Husan Mavlonov, Dec 3, 2026: <a href="https://www.uzdaily.uz/uzc/mirziyoev-raqamli-sohaga-20-milliard-dollar-jalb-qilish-maqsadini-qo%CA%BBydi/" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li><li>Bugun.uz, "President Shavkat Mirziyoyev announced this on December 3", Dec 3-4, 2026: <a href="https://t.me/bugunrasmiy/44168" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/bugunuzlive/67275" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>UzA, the national news agency, Latin-script Telegram, 138K subscribers, Dec 3, 2026: <a href="https://t.me/uzauzlot/88210" target="_blank" rel="noopener noreferrer">Post</a></li><li>Daryo, Cyrillic Telegram, the brothers turned down \$2 million for Y Combinator, 2.4K views, Dec 4, 2026: <a href="https://t.me/daryo_kirill/158881" target="_blank" rel="noopener noreferrer">Post</a></li><li>Fergana regional statistics office, Dec 4, 2026: <a href="https://t.me/farstataxborot/31619" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yangi O'zbekiston and Pravda Vostoka, state newspapers (print and web): the head of state noted the founders of Defex Robotics, Hasan and Husan Mavlonov, Dec 5, 2026: <a href="https://yuz.uz/ru/news/ot-idei---k-mirovomu-rnku-otechestvenne-startap-vxodyat--na-mejdunarodny-uroven" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Business Ombudsman under the President of Uzbekistan, Dec 3, 2026: <a href="https://t.me/biznes_ombudsman/15019" target="_blank" rel="noopener noreferrer">Post</a></li><li>Bugun.uz, "President Shavkat Mirziyoyev announced this on December 3", Dec 4, 2026: <a href="https://bugun.uz/ozbekistonlik-yoshlarning-tortta-startapi-ilk-bor-y-combinator/" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>Biznesradar, feature on the Defex Robotics startup of Hasan and Husan Mavlonov, Dec 4, 2026: <a href="https://biznesradar.uz/en/news/ozbekistonlik-aka-ukalarning-defex-robotics-starta" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://biznesradar.uz/ru/news/ozbekistonlik-aka-ukalarning-defex-robotics-starta" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://biznesradar.uz/news/ozbekistonlik-aka-ukalarning-defex-robotics-starta" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://biznesradar.uz/kr/news/ozbekistonlik-aka-ukalarning-defex-robotics-starta" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a>, <a href="https://biznesradar.uz/yangi/news/ozbekistonlik-aka-ukalarning-defex-robotics-starta" target="_blank" rel="noopener noreferrer">Uzbek new Latin</a></li><li>Daryo, Kotib AI feature linking to its article on Hasan and Husan Mavlonov, Dec 6, 2026: <a href="https://daryo.uz/2026/12/06/bir-yil-oldin-suniy-intellekt-ozbekcha-gapira-olmasdi-prezident-bilan-uchrashgan-kotib-ai-startapi-haqida/" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://daryo.uz/uz/2026/12/06/bir-yil-oldin-suniy-intellekt-ozbekcha-gapira-olmasdi-prezident-bilan-uchrashgan-kotib-ai-startapi-haqida/" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li></ul>
+<h2>National television</h2>
+<ul><li>O'zbekiston 24, 7-minute live morning report, Nov 11, 2026: <a href="https://www.youtube.com/watch?v=K-i2GERFxxo" target="_blank" rel="noopener noreferrer">Watch</a></li><li>Dunyo bo'ylab, "Наши за рубежом" feature, Nov 7, 2026: <a href="https://www.youtube.com/watch?v=oau6Rq9DSNg" target="_blank" rel="noopener noreferrer">Watch</a></li><li>O'zbekiston 24, Axborot 24 evening news, close-up of the Defex Robotics card (Hasan Mavlonov, \$500K investment) at 12:40 and the President's speech, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=ey4zxHQLbQc" target="_blank" rel="noopener noreferrer">Watch</a></li><li>O'zbekiston 24, Axborot 24, TV interview with co-founder Hasan Mavlonov at 3:50, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=8wO1s7zPpSs" target="_blank" rel="noopener noreferrer">Watch</a></li><li>O'zbekiston 24, Nov 11 morning interview with Husan Mavlonov ("startup founder" at 3:00), posted by Alisher Sadullaev and O'zbekiston 24, Nov 11-13, 2026: <a href="https://www.youtube.com/watch?v=2XHPHEmZ8ag" target="_blank" rel="noopener noreferrer">Watch 1</a>, <a href="https://www.youtube.com/watch?v=qe5ghBptvEw" target="_blank" rel="noopener noreferrer">Watch 2</a></li><li>Sevimli TV, morning news with the Defex Robotics card, Dec 4, 2026: <a href="https://www.youtube.com/watch?v=4O44LzxNXjc" target="_blank" rel="noopener noreferrer">Watch</a></li></ul>
+<h2>Interviews and features</h2>
+<ul><li>The Tech, interview with the twin founders, Nov 17, 2026: <a href="https://the-tech.kz/otkazalis-ot-2-millionov-radi-y-combinator-kak-bratya-iz-uzbekistana-sozdayut-robotov-dlya-zavodov/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Digital Business, feature on the twin founders, Nov 11, 2026: <a href="https://digitalbusiness.kz/2026-11-11/bratya-bliznetsi-iz-uzbekistana-proshli-v-y-combinator-i-privlekut-500-tisyach/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Limon Media, long interview, Sep 3, 2026: <a href="https://limon.kg/ru/news:86646" target="_blank" rel="noopener noreferrer">Russian</a></li><li>QUASA, story, Nov 18, 2026: <a href="https://quasa.io/ru/stories/defex-robotics-voshel-v-y-combinator-do-vyhoda-gotovogo-oborudovaniya" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Daryo, feature on the twin founders, Dec 4, 2026: <a href="https://daryo.uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://daryo.uz/uz/2026/12/04/ozbekistonlik-aka-uka-y-combinator-uchun-2-mln-dollardan-voz-kechdi/" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li></ul>
+<h2>News: government and Uzbekistan</h2>
+<ul><li>gov.uz, Youth Affairs Agency, Nov 9, 2026: <a href="https://gov.uz/en/yoshlar/news/view/246671" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://gov.uz/ru/yoshlar/news/view/246671" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://gov.uz/oz/yoshlar/news/view/246671" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>UzDaily, Nov 9, 2026: <a href="https://www.uzdaily.uz/en/defex-robotics-becomes-third-uzbek-startup-accepted-by-yc/" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://www.uzdaily.uz/ru/startap-defex-robotics-stal-tretim-proektom-iz-uzbekistana-v-y-combinator/" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://www.uzdaily.uz/uz/%C3%B6zbekistonlik-defex-robotics-startapi-y-combinatorga-qabul-qilindi/" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://www.uzdaily.uz/uzc/o%CA%BBzbekistonlik-defex-robotics-startapi-y-combinatorga-qabul-qilindi/" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li><li>Pivot, Nov 7, 2026: <a href="https://pivot.uz/third-uzbek-founder-joins-y-combinator/" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://pivot.uz/uz/ozbekistonlik-uchinchi-founder-y-combinatorga-kirdi/" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>Frank.uz, Nov 9, 2026: <a href="https://frank.uz/en/news/y-combinator-defex-robotics-third-uzbek-startup" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://frank.uz/news/uzbekskij-startap-defex-robotics-y-combinator" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://frank.uz/uz/news/y-combinator-defex-robotics-ozbek-startapi" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>ixbt.uz, Nov 9, 2026: <a href="https://ixbt.uz/news/2026/11/09/uzbekskii-startap-defex-robotics-prosel-otbor-v-prestiznyi-akselerator-y-combinator.html" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://ixbt.uz/en/news/2026/11/09/uzbekskii-startap-defex-robotics-prosel-otbor-v-prestiznyi-akselerator-y-combinator.html" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://ixbt.uz/uz/news/2026/11/09/uzbekskii-startap-defex-robotics-prosel-otbor-v-prestiznyi-akselerator-y-combinator.html" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>Stair.uz, Nov 9, 2026: <a href="https://stair.uz/en/za-rubezhom/news-8598/" target="_blank" rel="noopener noreferrer">English</a></li><li>Kundalik News, Nov 12, 2026: <a href="https://kundaliknews.uz/en/a/ikki-ozbekistonlik-startapi-dunyoning-ye" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://kundaliknews.uz/uz/a/ikki-ozbekistonlik-startapi-dunyoning-ye" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://kundaliknews.uz/ru/a/ikki-ozbekistonlik-startapi-dunyoning-ye" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://kundaliknews.uz/cyr/a/ikki-ozbekistonlik-startapi-dunyoning-ye" target="_blank" rel="noopener noreferrer">Uzbek Cyrillic</a></li><li>Tribune.uz, "21-year-old brothers from Uzbekistan found a startup in the US", twins Husan and Hasan Mavlonov, Nov 11, 2026: <a href="https://tribune.uz/en/gorod/news-10069/" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://tribune.uz/gorod/21-letnie-bratya-iz-uzbekistana-sozdali-startap-v-ssha-i-10069/" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://tribune.uz/uz/gorod/ozbekistondan-bolgan-21-yoshli-aka-uka-aqshda-startap-yaratib-10069/" target="_blank" rel="noopener noreferrer">Uzbek</a></li></ul>
+<h2>News: regional and international</h2>
+<ul><li>The Tech, Kazakhstan: <a href="https://the-tech.kz/uzbekistanecz-husan-mavlonov-popal-v-y-combinator-s-proektom-promyshlennyh-robotov/" target="_blank" rel="noopener noreferrer">Nov 9, 2026</a>, <a href="https://the-tech.kz/4-startapa-iz-uzbekistana-proshli-v-y-combinator/" target="_blank" rel="noopener noreferrer">Nov 14, 2026</a></li><li>Limon Media, Kyrgyzstan, Nov 9, 2026: <a href="https://limon.kg/ru/news:86909" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Tazabek, Kyrgyzstan, Nov 9, 2026: <a href="https://tazabek.kg/ca/news:51897/" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Stanbase, Nov 7, 2026: <a href="https://stanbase.tech/news/khusan-mavlonov-of-defex-robotics-joins-the-y-combinator-accelerator" target="_blank" rel="noopener noreferrer">English</a></li><li>bitPress, Kazakhstan, Nov 7, 2026: <a href="https://bitpress.kz/news/robototekhnicheskiy-startap-uzbekskogo-osnovatelya-prinyali-v-y-combinator" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Dealroom News, Nov 9, 2026: <a href="https://app.dealroom.co/news/note/uzbek-robotics-startup-defex-joins-y-combinator-turning-down-2m-in-term-sheets" target="_blank" rel="noopener noreferrer">English</a></li><li>DropsTab News, republished from The Tech, Nov 16, 2026: <a href="https://news.dropstab.com/ru/aggregator/zedf7ebb-they-turned-down-usd2-million-for-y-combinator-how-brothers-from-uzbekistan-are-building-robots-for" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Zayel, Nov 9, 2026: <a href="https://zayel.com/news/uzbek-founded-defex-robotics-joins-y-combinator" target="_blank" rel="noopener noreferrer">English</a></li><li>Tokhum, Nov 7, 2026: <a href="https://tokhum.com/en/article/defex-robotics-becomes-third-uzbek-startup-accepted-to-y-combinator" target="_blank" rel="noopener noreferrer">English</a></li><li>EADaily, Moscow news agency, Nov 30, 2026: <a href="https://eadaily.com/ru/news/2026/11/30/uzbekskie-tehnologicheskie-startapy-voshli-v-amerikanskiy-akselerator-y-combinator" target="_blank" rel="noopener noreferrer">Russian</a></li><li>The Tech, English editions, Nov 9 to 28, 2026: <a href="https://the-tech.media/en/articles/otkazalis-ot-2-millionov-radi-y-combinator-kak-bratya-iz-uzbekistana-sozdayut-robotov-dlya-zavodov" target="_blank" rel="noopener noreferrer">Interview</a>, <a href="https://the-tech.media/en/news/uzbekistanecz-husan-mavlonov-popal-v-y-combinator-s-proektom-promyshlennyh-robotov" target="_blank" rel="noopener noreferrer">News 1</a>, <a href="https://the-tech.media/en/news/4-startapa-iz-uzbekistana-proshli-v-y-combinator" target="_blank" rel="noopener noreferrer">News 2</a>, <a href="https://the-tech.media/en/news/startapy-iz-czentralnoj-azii-kotorye-privlekli-investiczii-v-noyabre-2026-goda" target="_blank" rel="noopener noreferrer">News 3</a></li><li>Tokhum, Nov 7, 2026: <a href="https://tokhum.com/ru/article/defex-robotics-becomes-third-uzbek-startup-accepted-to-y-combinator" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://tokhum.com/uz/article/defex-robotics-becomes-third-uzbek-startup-accepted-to-y-combinator" target="_blank" rel="noopener noreferrer">Uzbek</a>, <a href="https://tokhum.com/az/article/defex-robotics-becomes-third-uzbek-startup-accepted-to-y-combinator" target="_blank" rel="noopener noreferrer">Azerbaijani</a></li><li>Stair.uz, Nov 9, 2026: <a href="https://stair.uz/za-rubezhom/startap-defex-robotics-stal-tretim-proektom-iz-uzbekistana-v-8598/" target="_blank" rel="noopener noreferrer">Russian</a>, <a href="https://stair.uz/uz/za-rubezhom/defex-robotics-ozbekistondan-y-combinator-dasturiga-qabul-8598/" target="_blank" rel="noopener noreferrer">Uzbek</a></li><li>Dealroom News, public page, Nov 9, 2026: <a href="https://dealroom.co/news/170686-uzbek-robotics-startup-defex-joins-y-combinator-turning-down-2m-in-term-/" target="_blank" rel="noopener noreferrer">English</a></li><li>Valyuta.az, Azerbaijan, Nov 19, 2026: <a href="https://valyuta.az/news/ekiz-qardaslarin-startapi-milyonluq-investisiyadan-imtina-edib-uygun-terefdas-deyildiler" target="_blank" rel="noopener noreferrer">Azerbaijan</a></li><li>TechNode China, Defex Robotics selected for Y Combinator Winter 2027, Nov 19, 2026: <a href="https://cn.technode.com/post/2026-11-19/central-asia-tech-ecosystem-robotics-ai-data/" target="_blank" rel="noopener noreferrer">Chinese</a></li><li>The Daily Scout, Humanoids Summit report naming Husan Mavlonov of Defex Robotics, Dec 4, 2026: <a href="https://thedailyscout.com/s/E1VDoI5iEhs" target="_blank" rel="noopener noreferrer">English</a></li><li>Dealroom News, Peripheral Zero article naming Defex Robotics, Nov 25, 2026: <a href="https://dealroom.co/news/175621-uzbekistan-s-peripheral-zero-joins-y-combinator-with-no-users-no-revenue/" target="_blank" rel="noopener noreferrer">English</a></li><li>Prospect, Russia, reprint of EADaily, Nov 30, 2026: <a href="https://prospect.com.ru/news/7209475/uzbekskie-tehnologicheskie-startapy-voshli-v-amerikanskij-akselerator-y-combinator.html" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Tokhum, digest naming Defex Robotics, Nov 20, 2026: <a href="https://tokhum.com/az/article/uzbek-and-kazakh-startups-get-40-000-in-alibaba-cloud-ai-credits" target="_blank" rel="noopener noreferrer">Azerbaijani</a>, <a href="https://tokhum.com/en/article/uzbek-and-kazakh-startups-get-40-000-in-alibaba-cloud-ai-credits" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://tokhum.com/ru/article/uzbek-and-kazakh-startups-get-40-000-in-alibaba-cloud-ai-credits" target="_blank" rel="noopener noreferrer">Russian</a></li></ul>
+<h2>Speaking and judging pages</h2>
+<ul><li>Humanoids Summit Silicon Valley 2026, speaker, talk given Dec 1, 2026 (name and photo): <a href="https://humanoidssummit.com/" target="_blank" rel="noopener noreferrer">Speakers</a>, <a href="https://humanoidssummit.com/silicon-valley-2026-agenda" target="_blank" rel="noopener noreferrer">Agenda</a></li><li>WeMakeDevs, Patch the Conference hackathon, judge (name and photo): <a href="https://www.wemakedevs.org/hackathons/ptc/judges" target="_blank" rel="noopener noreferrer">Judges</a></li><li>Cosmo Hacks 2026, judge (name and photo): <a href="https://cosmohacks.com/" target="_blank" rel="noopener noreferrer">Website</a>, <a href="https://cosmohacks.devpost.com/" target="_blank" rel="noopener noreferrer">Devpost</a></li><li>Boston Robot Hackers, speaker, Nov 12, 2026: <a href="https://bostonrobothackers.com/news/25-yun-chang-talk-announcement.html" target="_blank" rel="noopener noreferrer">Announcement</a>, <a href="https://bostonrobothackers.com/" target="_blank" rel="noopener noreferrer">Home page</a></li><li>AGI Society, San Francisco chapter, featured speaker (name and photo), talk given Dec 1, 2026: <a href="https://luma.com/lq654fq4" target="_blank" rel="noopener noreferrer">Event</a>, <a href="https://www.linkedin.com/posts/agi-society_please-join-us-in-san-francisco-tomorrow-activity-7533128767347576832-gdDs" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://www.instagram.com/p/DgXUXZoSIAN/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li>Boston Robot Hackers, November news naming Husan Mavlonov, co-founder and CEO of Defex Robotics, Nov 5, 2026: <a href="https://bostonrobothackers.com/news/32-november-news-update.html" target="_blank" rel="noopener noreferrer">News</a></li><li>Humanoids Summit Silicon Valley 2026, attending companies: <a href="https://humanoidssummit.com/attending-companies-hs-sv-2026" target="_blank" rel="noopener noreferrer">List</a></li><li>AGI Society, official post with a video of Husan Mavlonov speaking at the San Francisco Chapter event (talk Dec 1, posted Dec 7, 2026): <a href="https://www.linkedin.com/posts/agi-artificialintelligence-sanfrancisco-ugcPost-7535820909434175488-ooUg/" target="_blank" rel="noopener noreferrer">Post</a></li></ul>
+<h2>Demos and events</h2>
+<ul><li>SCALE at GMI Demo Day, AGI House, Oct 23, 2026: <a href="https://luma.com/of986h6k" target="_blank" rel="noopener noreferrer">Event</a>, <a href="https://www.gmicloud.ai/blog/scale-at-gmi-cohort-2-demo-day-what-14-startups-demoed" target="_blank" rel="noopener noreferrer">GMI Cloud blog</a></li><li>Physical AI for Science Summit, demo, Dec 5, 2026: <a href="https://luma.com/29ib5l2r" target="_blank" rel="noopener noreferrer">Event</a></li><li>Claude Meetup, Physical AI for Science Demo Night, featured demo, Dec 5, 2026: <a href="https://luma.com/claude-9us2" target="_blank" rel="noopener noreferrer">Event</a></li><li>Lyra Capital, YC Foundersgiving Dinner, notable guest, Nov 22, 2026: <a href="https://lyracap.vc/events" target="_blank" rel="noopener noreferrer">Events</a></li><li>Lyra Capital, F26 Gala on the Bay, guest list, Dec 5, 2026: <a href="https://lyracap.vc/events/f26-gala-on-the-bay-dec-5" target="_blank" rel="noopener noreferrer">Event</a></li></ul>
+<h2>Company and founder profiles</h2>
+<ul><li>Stanbase, Husan Mavlonov: <a href="https://stanbase.tech/people/husan-mavlonov" target="_blank" rel="noopener noreferrer">Profile</a></li><li>SVTR, Defex Robotics: <a href="https://svtr.ai/orgs/defex-robotics" target="_blank" rel="noopener noreferrer">Profile</a></li><li>Crunchbase, Defex Robotics: <a href="https://www.crunchbase.com/organization/defex-9227" target="_blank" rel="noopener noreferrer">Profile</a></li></ul>
+<h2>YouTube</h2>
+<ul><li>Founder Aka, 22-minute interview, Nov 2026: <a href="https://www.youtube.com/watch?v=yiARJKGWrPc" target="_blank" rel="noopener noreferrer">Watch</a></li><li>Sevara, "From Uzbekistan to Silicon Valley" interview, Sep 19, 2026: <a href="https://www.youtube.com/watch?v=Tl3dCeF0FVw" target="_blank" rel="noopener noreferrer">Watch</a></li><li>Yoshlar Ventures, San Francisco office video, Nov 23, 2026: <a href="https://www.youtube.com/watch?v=RWysdm41tgk" target="_blank" rel="noopener noreferrer">Watch</a></li><li>UNLOCK Admissions interview (own channel), Nov 26, 2025: <a href="https://www.youtube.com/watch?v=57iL2J-NsNU" target="_blank" rel="noopener noreferrer">Watch</a></li><li>President's press service, AloqaBank startup presentation, Dec 3, 2026, 7K views: <a href="https://www.youtube.com/watch?v=Y1kX6i5fVtQ" target="_blank" rel="noopener noreferrer">Watch</a></li><li>O'zbekiston 24, startup presentation, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=g8fvxujdQ1Q" target="_blank" rel="noopener noreferrer">Watch</a></li><li>UZREPORT TV, President at the Y Combinator wall with the Defex Robotics card, Dec 3, 2026: <a href="https://www.youtube.com/watch?v=yuugu8e0mLU" target="_blank" rel="noopener noreferrer">Watch</a></li><li>Yoshlar Ventures, TechDigest #1, Defex Robotics segment at 12:32, Nov 29, 2026, 1K views: <a href="https://youtu.be/kPfEWrsYJVA" target="_blank" rel="noopener noreferrer">Watch</a></li><li>AGI Society San Francisco, December chapter event, full recording with Husan Mavlonov's talk, Dec 1, 2026: <a href="https://www.youtube.com/watch?v=uMYkmrCpdA8" target="_blank" rel="noopener noreferrer">Watch</a></li></ul>
+<h2>Telegram</h2>
+<ul><li>Alisher Sadullaev, Senator, 216K subscribers, 626K views, Nov 10, 2026: <a href="https://t.me/alisher_sadullaev/6036" target="_blank" rel="noopener noreferrer">Post</a></li><li>Xushnudbek.uz, 696K subscribers, 116K views: <a href="https://t.me/xushnudbek/35035" target="_blank" rel="noopener noreferrer">Post</a></li><li>Youth Affairs Agency, 236K subscribers: <a href="https://t.me/yoshlaragentligi/19235" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/yoshlaragentligi/19310" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>IT Park Uzbekistan: <a href="https://t.me/itpark_uz/22010" target="_blank" rel="noopener noreferrer">Post</a></li><li>O'zbekiston 24: <a href="https://t.me/uzbekistan24_tvnews/299291" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yoshlar TV, forwarded from Alisher Sadullaev's channel: <a href="https://t.me/yoshlar_tv/22101" target="_blank" rel="noopener noreferrer">Post</a></li><li>Bakhrom Ismailov, 124K subscribers: <a href="https://t.me/uz_migrant/2515" target="_blank" rel="noopener noreferrer">Post</a></li><li>The Tech, 27.5K subscribers: <a href="https://t.me/thetechkz/12497" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/thetechkz/12533" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/thetechkz/12536" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>SATashkent, 22.8K subscribers: <a href="https://t.me/satashkent/3449" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/satashkent/3485" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Digital Business, 10.9K subscribers: <a href="https://t.me/digitalbussinesskz/6986" target="_blank" rel="noopener noreferrer">Post</a></li><li>New Uzbekistan University, 10.7K subscribers, about co-founder Hasan Mavlonov and Defex Robotics, Nov 10, 2026: <a href="https://t.me/newuzbekistanuniversity/5279" target="_blank" rel="noopener noreferrer">Post</a></li><li>Pivot, 9.2K subscribers: <a href="https://t.me/pivotuzbekistan/3868" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/pivotuzbekistan/3871" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>UzCombinator, 9K subscribers: <a href="https://t.me/uzcombinator/1637" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yoshlar Ventures, 7.5K subscribers: <a href="https://t.me/yoshlarventures/2385" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/yoshlarventures/2414" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>StartupBase, 7.3K subscribers: <a href="https://t.me/startupbaseuz/9330" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/startupbaseuz/9332" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/startupbaseuz/9355" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/startupbaseuz/9365" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/startupbaseuz/9380" target="_blank" rel="noopener noreferrer">Post 5</a></li><li>Frank.uz, 4.9K subscribers: <a href="https://t.me/frank_uz/4000" target="_blank" rel="noopener noreferrer">Post</a></li><li>StartUpper, 4.7K subscribers: <a href="https://t.me/startupper_uz/3290" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzDaily: <a href="https://t.me/UZDAILY/87983" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/UZDAILYNEWSEN/82108" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/uzdailynewsuz/26290" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/uzdailyuzblot/18426" target="_blank" rel="noopener noreferrer">Post 4</a></li><li>INNO Technopark, 2.6K subscribers: <a href="https://t.me/innotechnopark/6075" target="_blank" rel="noopener noreferrer">Post</a></li><li>Stanbase, 2K subscribers: <a href="https://t.me/stanbasetech/736" target="_blank" rel="noopener noreferrer">Post</a></li><li>Press Secretary of the President, Sherzod Asadov, 166K subscribers, 42.4K views, President's speech names Hasan and Husan Mavlonov, Dec 3, 2026: <a href="https://t.me/Press_Secretary_Uz/8346" target="_blank" rel="noopener noreferrer">Post</a></li><li>President's press service, photo album with the Defex Robotics card, 59.7K views, Dec 3, 2026: <a href="https://t.me/shmirziyoyev/37806" target="_blank" rel="noopener noreferrer">Post</a></li><li>Alisher Sadullaev, 215K subscribers, 12.1K views, Dec 3, 2026: <a href="https://t.me/alisher_sadullaev/6081" target="_blank" rel="noopener noreferrer">Post</a></li><li>Youth Affairs Agency, 233K subscribers, 6.3K views, Dec 3, 2026: <a href="https://t.me/yoshlaragentligi/19532" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzA, national news agency, 324K subscribers, Dec 3, 2026: <a href="https://t.me/uza_uz/137676" target="_blank" rel="noopener noreferrer">Post</a></li><li>Ministry of Digital Technologies, 2.7K views, Dec 3, 2026: <a href="https://t.me/mitcuz/25787" target="_blank" rel="noopener noreferrer">Post</a></li><li>IT Park Uzbekistan, Yoshlar Ventures and StartupBase, Dec 3, 2026: <a href="https://t.me/itpark_uz/22255" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/yoshlarventures/2447" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/startupbaseuz/9461" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Joqargi Kenes, parliament of Karakalpakstan, 42.9K subscribers, 2.7K views, Dec 3, 2026: <a href="https://t.me/joqargikenes/34837" target="_blank" rel="noopener noreferrer">Post</a></li><li>State Customs Committee, 24.3K subscribers, Dec 3, 2026: <a href="https://t.me/customschannel/78138" target="_blank" rel="noopener noreferrer">Post</a></li><li>Regional governments: Navoiy (44.6K subscribers), Namangan (21.2K), Tashkent region (15K), Samarkand (12K), Chilonzor district, Dec 3, 2026: <a href="https://t.me/navoiy_hokimligi/160049" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/namvilhok/254719" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/toshvilpressa/68450" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/samviloyatihokimligi/23584" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/chilonzor_tuman_hokimligi/96190" target="_blank" rel="noopener noreferrer">Post 5</a></li><li>Xorazm.uz, 12.7K subscribers, Dec 3, 2026: <a href="https://t.me/xorazm_uz_rasmiy/19420" target="_blank" rel="noopener noreferrer">Post</a></li><li>Regional media: Sirdaryo TV (MTRK) and Yangi Sirdaryo newspaper, Dec 3, 2026: <a href="https://t.me/Sirdaryo_Mtrk/37595" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/yangisirdaryogazetasi/11474" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Ministry of Digital Technologies regional departments (Qashqadaryo, Sirdaryo), O'zkomnazorat and Namangan customs, Dec 3, 2026: <a href="https://t.me/kashrtvuz/8922" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/DepGulistan/5381" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/uzkomnazoratuz/11908" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/namanganbojxona/23966" target="_blank" rel="noopener noreferrer">Post 4</a></li><li>IT Park Karakalpakstan, IT Park Namangan, StartUp Yo'li and Startup Ambassadors (Fergana, Samarkand, Khorezm), Dec 3, 2026: <a href="https://t.me/it_park_kk/185" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/nitschool/8319" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/startup_yoli/3023" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/Fergana_Startup_Community/366" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/samarkandstartup/754" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/khorezm_startup/306" target="_blank" rel="noopener noreferrer">Post 6</a></li><li>Youth Affairs Agency regional channels (Jizzakh 5.7K, Samarkand 10K, Khorezm 19.4K subscribers), sharing Alisher Sadullaev's post, Nov 10-11, 2026: <a href="https://t.me/jizzax_yoshlar_agentligi/20869" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/yiasamyosh/44860" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/yoshlarxorazm/14759" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Startup Ambassadors network and startup channels, Nov 7-10, 2026: <a href="https://t.me/startup_ambassadors/685" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/startup_initiatives/4760" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/startup_initiatives/4761" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/debochadur/336" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/startupbaseru/535" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/khorezm_startup/274" target="_blank" rel="noopener noreferrer">Post 6</a>, <a href="https://t.me/Fergana_Startup_Community/354" target="_blank" rel="noopener noreferrer">Post 7</a>, <a href="https://t.me/samarkandstartup/717" target="_blank" rel="noopener noreferrer">Post 8</a></li><li>Khorezm Startup Ambassadors, TechDigest clip on Husan Mavlonov and Defex Robotics, Nov 30, 2026: <a href="https://t.me/khorezm_startup/302" target="_blank" rel="noopener noreferrer">Post</a></li><li>District and city governments in 11 regions, including Olmazor, Shayxontohur, Qiziltepa (23.9K subscribers), Rishton, So'x, Angren, Termiz, Khiva, Urgench and Navoiy city, Dec 3-4, 2026: <a href="https://t.me/olmazorhokimligi/69294" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/ohangaronshahar/92878" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/chortoqhokimligiuz/128593" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/uychihokimligi/188619" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/qibraytumaniaxborotxizmati/66608" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/termizshh/65829" target="_blank" rel="noopener noreferrer">Post 6</a>, <a href="https://t.me/Chusttumanhokimligi/77959" target="_blank" rel="noopener noreferrer">Post 7</a>, <a href="https://t.me/zarafshon_shahar_axborot_xizmat/136275" target="_blank" rel="noopener noreferrer">Post 8</a>, <a href="https://t.me/Bustonliq_tuman_hokimligi/56001" target="_blank" rel="noopener noreferrer">Post 9</a>, <a href="https://t.me/Xonobodpress/55396" target="_blank" rel="noopener noreferrer">Post 10</a>, <a href="https://t.me/khiva_city_press/59169" target="_blank" rel="noopener noreferrer">Post 11</a>, <a href="https://t.me/wwwkurgantepauz/51714" target="_blank" rel="noopener noreferrer">Post 12</a>, <a href="https://t.me/Navoiy_shahar_axborot_xizmat/142364" target="_blank" rel="noopener noreferrer">Post 13</a>, <a href="https://t.me/RISHTON_24/222394" target="_blank" rel="noopener noreferrer">Post 14</a>, <a href="https://t.me/Nishonhokimligi/60400" target="_blank" rel="noopener noreferrer">Post 15</a>, <a href="https://t.me/Ulugnorpressa/55001" target="_blank" rel="noopener noreferrer">Post 16</a>, <a href="https://t.me/muborakinfo/59195" target="_blank" rel="noopener noreferrer">Post 17</a>, <a href="https://t.me/navbahor_tumani_axborot_xizmati/199007" target="_blank" rel="noopener noreferrer">Post 18</a>, <a href="https://t.me/urganchshahar_uz/31180" target="_blank" rel="noopener noreferrer">Post 19</a>, <a href="https://t.me/gurlanhokimlik/33621" target="_blank" rel="noopener noreferrer">Post 20</a>, <a href="https://t.me/angrenhokimligi_7/208435" target="_blank" rel="noopener noreferrer">Post 21</a>, <a href="https://t.me/Bekobodtumanihokimligi/47277" target="_blank" rel="noopener noreferrer">Post 22</a>, <a href="https://t.me/Shayxontohur/54069" target="_blank" rel="noopener noreferrer">Post 23</a>, <a href="https://t.me/qiziltepa_hokimligi/116048" target="_blank" rel="noopener noreferrer">Post 24</a>, <a href="https://t.me/bostonpress/89626" target="_blank" rel="noopener noreferrer">Post 25</a>, <a href="https://t.me/suxliklars/154580" target="_blank" rel="noopener noreferrer">Post 26</a></li><li>UzReport.news, 21.4K subscribers, Dec 3, 2026: <a href="https://t.me/UzReport_uz/106600" target="_blank" rel="noopener noreferrer">Post</a></li><li>Andijan State University (15.3K subscribers) and Andijan State Technical Institute, Dec 3, 2026: <a href="https://t.me/adu_uz/69473" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/andtexnika/42815" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Regional departments and local media: Tashkent region culture, sports and customs, Ministry of Culture of Karakalpakstan, Youth Affairs Agency Tashkent region, Guliston and Oqoltin news, Beshariq tongi newspaper, Startup Ambassadors Namangan, Dec 3-4, 2026: <a href="https://t.me/viloyatMadaniyatboshqarmasi/23796" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/TOSHVIL_SPORT/79276" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/gulistontumanipress/48004" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/oqoltin_yangiliklari/37898" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/yiatvboshqarma/21128" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/NamanganStartUp/300" target="_blank" rel="noopener noreferrer">Post 6</a>, <a href="https://t.me/kulturapressaRK/24182" target="_blank" rel="noopener noreferrer">Post 7</a>, <a href="https://t.me/tvbbojxona/3996" target="_blank" rel="noopener noreferrer">Post 8</a>, <a href="https://t.me/beshariqtongi/27958" target="_blank" rel="noopener noreferrer">Post 9</a></li><li>Samarqand LIVE, 26K subscribers, article on Husan Mavlonov and Defex Robotics, 5.6K views, Nov 11, 2026: <a href="https://t.me/Samarqand_live/46740" target="_blank" rel="noopener noreferrer">Post</a></li><li>Stenford Kundaligi, 18.9K subscribers, 11.1K views, Nov 10, 2026: <a href="https://t.me/stanford_kundaligi/462" target="_blank" rel="noopener noreferrer">Post</a></li><li>Paiziev24, 13.7K subscribers, 6.7K views, Nov 7, 2026: <a href="https://t.me/paiziev24/2558" target="_blank" rel="noopener noreferrer">Post</a></li><li>Youth Affairs Agency regional channels sharing Alisher Sadullaev's post (Andijan, Surxondaryo, Fergana, Karakalpakstan, Navoiy, Tashkent region, Namangan, Tashkent city, Qashqadaryo, Sariosiyo), Nov 10-11, 2026: <a href="https://t.me/andyouthpress/31540" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/janub_yoshlari/68637" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/yia_Fergana/27969" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/jaslar_isleri_agentligi/35003" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/Navoiyyoshlari_uz/44688" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/yiatvboshqarma/20881" target="_blank" rel="noopener noreferrer">Post 6</a>, <a href="https://t.me/YIANamangan/64917" target="_blank" rel="noopener noreferrer">Post 7</a>, <a href="https://t.me/toshkentyoshlariuz/17294" target="_blank" rel="noopener noreferrer">Post 8</a>, <a href="https://t.me/sar_new/17975" target="_blank" rel="noopener noreferrer">Post 9</a>, <a href="https://t.me/qashqadaryoyoshlariuz/39704" target="_blank" rel="noopener noreferrer">Post 10</a></li><li>IT Park Andijan, Nov 9, 2026: <a href="https://t.me/Andijon_ITpark/1884" target="_blank" rel="noopener noreferrer">Post</a></li><li>District and city governments (Karmana 12.5K, Uchqorgon, Davlatobod, Norin, Namangan city, Zomin), the national electric grid company and its Tashkent branch, Dec 3, 2026: <a href="https://t.me/karmana_tumani_axborot_xizmati/104152" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/ichkurganmurojaat/127891" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/govuzdavlatobod/144418" target="_blank" rel="noopener noreferrer">Post 3</a>, <a href="https://t.me/norin_tuman_hokimligi/125674" target="_blank" rel="noopener noreferrer">Post 4</a>, <a href="https://t.me/axborotxizmati/156553" target="_blank" rel="noopener noreferrer">Post 5</a>, <a href="https://t.me/zominsharqtongi/86177" target="_blank" rel="noopener noreferrer">Post 6</a>, <a href="https://t.me/uzmetaxborotxizmati/66119" target="_blank" rel="noopener noreferrer">Post 7</a>, <a href="https://t.me/ToshkentMET_Axborot/8371" target="_blank" rel="noopener noreferrer">Post 8</a></li><li>effect.uz, StartupBase digest and Startup Surxon, Dec 3-4, 2026: <a href="https://t.me/effectuz/101076" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/startupbaseuz/9469" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/startup_surxon/247" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Jonli Bolta, 414K subscribers, 41.2K views, "20-year-old Husan Mavlonov's Defex Robotics" accepted into Y Combinator, Nov 11, 2026: <a href="https://t.me/Jonli_Bolta/142381" target="_blank" rel="noopener noreferrer">Post</a></li><li>Tech.az Media (Azerbaijan), "Uzbek twin brothers turned down a \$2 million investment offer", Nov 27, 2026: <a href="https://t.me/techaz_media/6649" target="_blank" rel="noopener noreferrer">Post</a></li><li>Startap &amp; Biznes Insight, Nuruddin Blogs and Hujjatlar to'plami, Dec 3-4, 2026: <a href="https://t.me/Biznesstartap1/2367" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://t.me/nuruddinblogs/5405" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://t.me/YIAhujjat/12882" target="_blank" rel="noopener noreferrer">Post 3</a></li></ul>
+<h2>Instagram</h2>
+<ul><li>Marifat Jamal, interview with Husan, Nov 18, 2026, 4,763 likes: <a href="https://www.instagram.com/reel/Df4uGq4xHgq/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Abdulaziz Yakubov (aka.yakubov), Oct 20, 2026, 2,307 likes: <a href="https://www.instagram.com/reel/DeuAOHXIULC/" target="_blank" rel="noopener noreferrer">Post</a></li><li>The Tech, 803, 443 and 383 likes: <a href="https://www.instagram.com/p/Df1JAfrlVAB/" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.instagram.com/p/Dfwb2W5ldLP/" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://www.instagram.com/p/DfgpyxWDRuh/" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Digital Business, Nov 11, 2026, 761 likes: <a href="https://www.instagram.com/p/DfmHBEKDBTO/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yasin Ehsan (mellamoyasin), first reel 659 likes: <a href="https://www.instagram.com/reel/DffMLbzxj7F/" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.instagram.com/reel/DfjFc1vROEL/" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Limon Media, interview Sep 3 (514 likes) and news Nov 8 (446 likes): <a href="https://www.instagram.com/p/Dc2yhO6Cd67/" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.instagram.com/p/DfgxZL1NuHI/" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Hashim Syed (hsyed02), Sep 18, 2026, 252 likes: <a href="https://www.instagram.com/reel/Dda6zqgTtpO/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yoshlar Ventures, Nov 7, 2026, 251 likes: <a href="https://www.instagram.com/reel/DfcBmJgxOXe/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Nurafshon TV, Nov 12, 2026, 235 likes: <a href="https://www.instagram.com/reel/DfquOnZqNPz/" target="_blank" rel="noopener noreferrer">Post</a></li><li>New Uzbekistan University, about co-founder Hasan Mavlonov and Defex Robotics, Nov 11, 2026, 201 likes: <a href="https://www.instagram.com/p/DfmRJcBRwVS/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Silkroad Innovation Hub, Nov 9, 2026, 186 likes: <a href="https://www.instagram.com/p/DfiG7lCv2YO/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Silkroad Innovation Hub, program posts, Jul to Sep 2026: <a href="https://www.instagram.com/reel/DcjWbYVtVyu/" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.instagram.com/reel/DbpGugsNeH5/" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://www.instagram.com/p/DbbZFN-Gp_S/" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Bakhrom Ismailov (bakhromis_us), Nov 9, 2026, 117 likes: <a href="https://www.instagram.com/p/Dfix30KhfB-/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Stanbase, Nov 7, 2026, 96 likes: <a href="https://www.instagram.com/p/Dfb6fvMCXbH/" target="_blank" rel="noopener noreferrer">Post</a></li><li>StartupBase, Nov 17, 2026, 55 likes: <a href="https://www.instagram.com/p/Df33GW9pVL8/" target="_blank" rel="noopener noreferrer">Post</a></li><li>INNO Technopark, Nov 22, 2026, 46 likes: <a href="https://www.instagram.com/p/DgC-cyUotGl/" target="_blank" rel="noopener noreferrer">Post</a></li><li>Humanoids Summit, Nov 26, 2026: <a href="https://www.instagram.com/p/DgOj14QlR1E/" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzCombinator, Nov 7, 2026: <a href="https://www.instagram.com/p/Dfb-Rmjimq6/" target="_blank" rel="noopener noreferrer">Post</a></li><li>TechDigest contest reel naming Husan Mavlonov and Defex Robotics (with Debocha), Nov 30, 2026: <a href="https://www.instagram.com/shohjahon_rajabboyev_/reel/DgX4LNnojt5/" target="_blank" rel="noopener noreferrer">Post</a></li></ul>
+<h2>Threads, X and Facebook</h2>
+<ul><li>Talgat Kussainov on Threads, Nov 11, 2026, 3.2K views: <a href="https://www.threads.com/@talgat_kussainov/post/DfmAViVjKuj" target="_blank" rel="noopener noreferrer">Post</a></li><li>Digital Nomads KG on Threads, Nov 17, 2026, 793 views: <a href="https://www.threads.com/@digital_nomads.kg/post/Df3z_OVILSw" target="_blank" rel="noopener noreferrer">Post</a></li><li>Stanbase on Threads, Nov 7, 2026, 613 views: <a href="https://www.threads.com/@stanbasetech/post/Dfb6fcxHylZ" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzDaily on X, Nov 9, 2026: <a href="https://x.com/UzDailycom/status/2119858469788336202" target="_blank" rel="noopener noreferrer">English</a>, <a href="https://x.com/uzdailyuz/status/2119719747147165939" target="_blank" rel="noopener noreferrer">Russian</a></li><li>Alisher Sadullaev on Facebook, Nov 10 and 11, 2026: <a href="https://www.facebook.com/alisher.sadullaev.zafarovich/posts/1733468231502299" target="_blank" rel="noopener noreferrer">Post</a>, <a href="https://www.facebook.com/alisher.sadullaev.zafarovich/videos/1002857966201162" target="_blank" rel="noopener noreferrer">O'zbekiston 24 video</a></li><li>Youth Affairs Agency on Facebook, Nov 9, 2026: <a href="https://www.facebook.com/yoshlaragentligirasmiy/posts/1453580560290223" target="_blank" rel="noopener noreferrer">Post</a></li><li>Hashim Syed on Facebook, Oct 25, 2026: <a href="https://www.facebook.com/100078326621701/videos/1818500749180882" target="_blank" rel="noopener noreferrer">Video</a></li><li>Limon.kg on Facebook, Nov 8, 2026: <a href="https://www.facebook.com/limonkg/posts/1778347857625146/" target="_blank" rel="noopener noreferrer">Post</a></li></ul>
+<h2>LinkedIn</h2>
+<ul><li>Alisher Sadullaev, Senator, Youth Affairs Agency, 803 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7525937955534749697" target="_blank" rel="noopener noreferrer">Post</a></li><li>Vladimir Norov, former Foreign Minister of Uzbekistan, 101 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7528352840898048000" target="_blank" rel="noopener noreferrer">Post</a></li><li>Humanoids Summit, speaker announcement: <a href="https://www.linkedin.com/feed/update/urn:li:share:7531900351227146241" target="_blank" rel="noopener noreferrer">Post</a></li><li>UzCombinator, 443 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7524782311662575616" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yasin Ehsan, CEO of Headstarter, 394 and 135 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7524996119240531968" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7528631338644430848" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>The Tech Media Central Eurasia, 377, 154 and 143 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7526992905312481282" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7531977053475356673" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7525416717309669376" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Abdulaziz Yakubov, CEO of Yoshlar Ventures, 361 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7524795692658372608" target="_blank" rel="noopener noreferrer">Post</a></li><li>Stanbase, 260 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7524773260601749504" target="_blank" rel="noopener noreferrer">Post</a></li><li>Yoshlar Ventures, 194 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7525792637925093376" target="_blank" rel="noopener noreferrer">Post</a></li><li>Youth Affairs Agency, 139 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7525449820073828352" target="_blank" rel="noopener noreferrer">Post</a></li><li>Almansur Amanbay, 94 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7532324192038481922" target="_blank" rel="noopener noreferrer">Post</a></li><li>DigitalBusiness.kz, 74 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7526221803711639554" target="_blank" rel="noopener noreferrer">Post</a></li><li>Azim Egamberdiev, Yoshlar Ventures, 64 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7524820982763773953" target="_blank" rel="noopener noreferrer">Post</a></li><li>Tech.az, Azerbaijan, 25 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7532049896770772993" target="_blank" rel="noopener noreferrer">Post</a></li><li>Valery Yalouskikh, MA7 Ventures, 22 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7525435294272147456" target="_blank" rel="noopener noreferrer">Post</a></li><li>Openshelf, Physical AI for Science Demo Night: <a href="https://www.linkedin.com/feed/update/urn:li:share:7532085435561451520" target="_blank" rel="noopener noreferrer">Post</a></li><li>Hasan Abdukarimov, Director, IT Park Uzbekistan (Kashkadarya): <a href="https://www.linkedin.com/feed/update/urn:li:share:7525438482647769088" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7524926727845003264" target="_blank" rel="noopener noreferrer">Post 2</a></li><li>Pito Salas, Boston Robot Hackers, talk announcement: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7525167311100682240" target="_blank" rel="noopener noreferrer">Post</a></li><li>SCALE at GMI: <a href="https://www.linkedin.com/feed/update/urn:li:share:7526730412144910336" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7520588561042038784" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7515859036295270401" target="_blank" rel="noopener noreferrer">Post 3</a></li><li>Nicole Gong, GMI Cloud, 57 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7524567392199368704" target="_blank" rel="noopener noreferrer">Post</a></li><li>Charles Soderstrom, Yebo-Ai, demo day: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7519616898863644672" target="_blank" rel="noopener noreferrer">Post</a></li><li>Parth Chandak, Zoox, fellow Cal Hacks judge, 147 reactions: <a href="https://www.linkedin.com/feed/update/urn:li:share:7520588724141989888" target="_blank" rel="noopener noreferrer">Post</a></li><li>Bakhrom Ismailov, 12Robotics, acknowledgement in robotics report: <a href="https://www.linkedin.com/feed/update/urn:li:share:7520321249345040384" target="_blank" rel="noopener noreferrer">Post</a></li><li>Tokhum: <a href="https://www.linkedin.com/feed/update/urn:li:share:7524801738089082881" target="_blank" rel="noopener noreferrer">Post</a></li><li>BuildCored participants about the program Husan ran: <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7462048736454651904" target="_blank" rel="noopener noreferrer">Post 1</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7462032904156536832" target="_blank" rel="noopener noreferrer">Post 2</a>, <a href="https://www.linkedin.com/feed/update/urn:li:share:7460653695613956097" target="_blank" rel="noopener noreferrer">Post 3</a></li></ul>
 
-    <nav class="socials" aria-label="Elsewhere">
-      <a href="mailto:husanmavlonov79@gmail.com" rel="me">email</a>
-      <span class="sep" aria-hidden="true">·</span>
-      <a href="https://www.linkedin.com/in/husan-mavlonov" target="_blank" rel="me noopener">linkedin</a>
-      <span class="sep" aria-hidden="true">·</span>
-      <a href="https://github.com/PeterVanPercson" target="_blank" rel="me noopener">github</a>
-      <span class="sep" aria-hidden="true">·</span>
-      <a href="https://www.instagram.com/mavhusan/" target="_blank" rel="me noopener">instagram</a>
-      <span class="sep" aria-hidden="true">·</span>
-      <a href="https://x.com/MavlonovHusan" target="_blank" rel="me noopener">x</a>
-      <span class="sep tg-sep" aria-hidden="true">·</span>
-      <a id="tgRequest" href="#tg-request" aria-expanded="false" aria-controls="tgForm">telegram channel <span class="note">(request to join 1500+ engineers)</span></a>
-    </nav>
-
-    <section class="xp" id="experience" aria-labelledby="xpTitle">
-      <h2 class="section-label" id="xpTitle">experience</h2>
-      <ul class="xp-list" id="xpList">
-        <li class="xp-row">
-          <a class="xp-logo" href="https://defexrobotics.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/defex.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://defexrobotics.com/" target="_blank" rel="noopener">Defex Robotics</a><span class="yc-pill" title="Y Combinator W27"><img src="/logos/yc.svg" alt="Y Combinator" width="14" height="14"><span>W27</span></span></p>
-            <p class="xp-when"><span>co-founder &amp; ceo</span> · <span>mar 2026 – now</span></p>
-            <p class="xp-what">Industrial robots for connectors.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <a class="xp-logo" href="https://umich.edu/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/michigan.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://umich.edu/" target="_blank" rel="noopener">University of Michigan</a></p>
-            <p class="xp-when"><span>student &amp; researcher</span> · <span>2025 – 2026</span></p>
-            <p class="xp-what">UM&ndash;SJTU dual degree. Dropped out.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <a class="xp-logo" href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/sjtu.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://en.sjtu.edu.cn/" target="_blank" rel="noopener">Shanghai Jiao Tong University</a></p>
-            <p class="xp-when"><span>researcher</span> · <span>jan 2026 – jun 2026</span></p>
-            <p class="xp-what">Optical diagnostics in Prof. David Hung&rsquo;s lab.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <a class="xp-logo" href="https://www.lumiere-education.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/lumiere.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://www.lumiere-education.com/" target="_blank" rel="noopener">Lumiere Education</a></p>
-            <p class="xp-when"><span>research scholar</span> · <span>feb 2026 – jun 2026</span></p>
-            <p class="xp-what">Meta-analysis of 80 battery-AI datasets.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <a class="xp-logo" href="https://www.comu.edu.tr/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/comu.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://www.comu.edu.tr/" target="_blank" rel="noopener">&Ccedil;anakkale Onsekiz Mart University</a></p>
-            <p class="xp-when"><span>researcher</span> · <span>sep 2024 – jun 2025</span></p>
-            <p class="xp-what">Polymer electrolytes for Li-ion batteries.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <a class="xp-logo" href="https://iplt.uz/en/homepage/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/logos/arifov.jpeg?v=2" alt="" width="176" height="176" loading="lazy" decoding="async"></a>
-          <div>
-            <p class="xp-name"><a href="https://iplt.uz/en/homepage/" target="_blank" rel="noopener">Arifov Institute of Ion-Plasma and Laser Technologies</a></p>
-            <p class="xp-when"><span>research assistant</span> · <span>jun 2024 – sep 2024</span></p>
-            <p class="xp-what">Lithium-ion battery materials. Physics workshop for 250+ students.</p>
-          </div>
-        </li>
-        <li class="xp-row">
-          <span class="xp-logo" aria-hidden="true"><img src="/logos/brandcenter.jpeg" alt="" width="176" height="176" loading="lazy" decoding="async"></span>
-          <div>
-            <p class="xp-name">Brand Center</p>
-            <p class="xp-when"><span>co-founder</span> · <span>2021 – 2022</span></p>
-            <p class="xp-what">Clothing shop. $250K ARR in two months.</p>
-          </div>
-        </li>
-      </ul>
-      <button class="xp-more" id="xpMore" type="button" aria-expanded="false" aria-controls="xpList" hidden><span class="xp-more__t"></span></button>
-      <script>/* collapse before first paint; without JS every row simply shows.
-         collapse = the vanish from skiper 56 / aceternity's vanish input, run bottom to top:
-         a line climbs the hidden rows, everything under it turns to dust that jitters and fades,
-         and the gap closes right behind it with the button held under the cursor, so the rows
-         sink into the button and come apart there. expand runs it backwards, top to bottom.
-         the rows are painted to a canvas ahead of time, while the page is idle, so a press
-         starts at once; each frame only touches the band where dust is alive */
-      (function () {
-        var list = document.getElementById('xpList');
-        var btn = document.getElementById('xpMore');
-        var rows = Array.prototype.slice.call(list.children);
-        var extra = rows.slice(4);
-        if (!extra.length) return;
-        var still = matchMedia('(prefers-reduced-motion: reduce)');
-        var LAG = 170, LIFE = [200, 440];
-        var busy = false, cache = null, cacheWidth = 0;
-        function ease(t) { return t <= 0 ? 0 : t >= 1 ? 1 : 0.5 - 0.5 * Math.cos(Math.PI * t); }
-        var UNEASE = new Float32Array(1025);
-        (function () {
-          for (var k = 0; k <= 1024; k++) {
-            var lo = 0, hi = 1, p = k / 1024;
-            for (var j = 0; j < 24; j++) { var mid = (lo + hi) / 2; if (ease(mid) < p) lo = mid; else hi = mid; }
-            UNEASE[k] = lo;
-          }
-        })();
-        function unease(p) { var f = p * 1024, k = f | 0; return k >= 1024 ? UNEASE[1024] : UNEASE[k] + (UNEASE[k + 1] - UNEASE[k]) * (f - k); }
-        function label(open) {
-          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-          btn.querySelector('.xp-more__t').textContent = open ? 'collapse' : 'expand';
-        }
-
-        /* lay the list out open without showing it, measure it and paint the hidden rows */
-        function prepare() {
-          var wasCollapsed = list.classList.contains('is-collapsed');
-          var lr0 = list.getBoundingClientRect();
-          var floorNow = rows[3].getBoundingClientRect().bottom - lr0.top;
-          if (wasCollapsed) {
-            list.style.height = floorNow + 'px';
-            list.classList.add('is-vanishing');
-            list.classList.remove('is-collapsed');
-          }
-          var lr = list.getBoundingClientRect();
-          var floor = rows[3].getBoundingClientRect().bottom - lr.top;
-          var spots = extra.map(function (row) {
-            var r = row.getBoundingClientRect();
-            return { top: r.top - lr.top, bottom: r.bottom - lr.top };
-          });
-          var full = spots[spots.length - 1].bottom;
-          var pad = 24;
-          var box = { x: -pad, y: spots[0].top - pad, w: lr.width + pad * 2, h: full - spots[0].top + pad * 2 };
-          var dpr = Math.min(window.devicePixelRatio || 1, 2);
-          while (dpr > 1 && box.w * box.h * dpr * dpr > 6e6) dpr -= 0.25;
-          var c = document.createElement('canvas');
-          c.width = Math.ceil(box.w * dpr);
-          c.height = Math.ceil(box.h * dpr);
-          var ctx = c.getContext('2d', { willReadFrequently: true });
-          ctx.scale(dpr, dpr);
-          ctx.textBaseline = 'alphabetic';
-          var ox = lr.left + box.x, oy = lr.top + box.y;
-          var range = document.createRange();
-          extra.forEach(function (row) {
-            var tile = row.querySelector('.xp-logo');
-            var walk = document.createTreeWalker(row, NodeFilter.SHOW_TEXT);
-            for (var node = walk.nextNode(); node; node = walk.nextNode()) {
-              if (tile && tile.contains(node)) continue;
-              var cs = getComputedStyle(node.parentElement);
-              ctx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
-              ctx.fillStyle = cs.color;
-              if ('letterSpacing' in ctx) ctx.letterSpacing = cs.letterSpacing === 'normal' ? '0px' : cs.letterSpacing;
-              var text = node.data, m, re = /\S+/g;
-              while ((m = re.exec(text))) {
-                range.setStart(node, m.index);
-                range.setEnd(node, m.index + m[0].length);
-                var r = range.getClientRects()[0];
-                if (!r) continue;
-                var word = cs.textTransform === 'lowercase' ? m[0].toLowerCase() : cs.textTransform === 'uppercase' ? m[0].toUpperCase() : m[0];
-                var asc = ctx.measureText(word).fontBoundingBoxAscent || r.height * 0.78;
-                ctx.fillText(word, r.left - ox, r.top - oy + asc);
-              }
-            }
-          });
-          /* canvas text on a mac is drawn heavier than the page's antialiased text (light ink
-             measured 23%); thin it so dust and real text meet without a seam */
-          if (/Mac/.test(navigator.platform) && navigator.maxTouchPoints < 2) {
-            var ink = ctx.getImageData(0, 0, c.width, c.height), id = ink.data;
-            for (var a = 3; a < id.length; a += 4) {
-              if (!id[a]) continue;
-              var f = id[a] / 255;
-              id[a] = id[a - 3] > 128 ? 235 * f * f : 248 * Math.pow(f, 1.4);
-            }
-            ctx.putImageData(ink, 0, 0);
-          }
-          extra.forEach(function (row) {
-            var tile = row.querySelector('.xp-logo');
-            var img = tile && tile.querySelector('img');
-            if (!tile) return;
-            var tr = tile.getBoundingClientRect();
-            ctx.fillStyle = getComputedStyle(tile).backgroundColor;
-            ctx.fillRect(tr.left - ox, tr.top - oy, tr.width, tr.height);
-            if (img && img.complete && img.naturalWidth) {
-              var ir = img.getBoundingClientRect();
-              ctx.drawImage(img, ir.left - ox, ir.top - oy, ir.width, ir.height);
-            }
-          });
-          if (wasCollapsed) {
-            list.classList.add('is-collapsed');
-            list.classList.remove('is-vanishing');
-            list.style.height = '';
-          }
-          var img = ctx.getImageData(0, 0, c.width, c.height);
-          var W = img.width, H = img.height, d32 = new Uint32Array(img.data.buffer), count = 0, i, x, y;
-          for (i = 0; i < d32.length; i++) if ((d32[i] >>> 24) > 24) count++;
-          var st = count > 160000 ? 2 : 1;
-          var cap = st === 1 ? count : Math.ceil(W / 2) * Math.ceil(H / 2);
-          var g = { n: 0, st: st, x: new Float32Array(cap), y: new Float32Array(cap), jx: new Float32Array(cap), jy: new Float32Array(cap),
-            ox: new Float32Array(cap), oy: new Float32Array(cap), life: new Float32Array(cap), at: new Float32Array(cap), rgba: new Uint32Array(cap * st * st) };
-          var n = 0;
-          /* row by row, so grains stay sorted top to bottom and a band is one slice */
-          for (y = 0; y < H; y += st) {
-            for (x = 0; x < W; x += st) {
-              var any = false;
-              for (var dy = 0; dy < st; dy++) for (var dx = 0; dx < st; dx++) {
-                var px = x + dx < W && y + dy < H ? d32[(y + dy) * W + x + dx] : 0;
-                if ((px >>> 24) <= 24) px = 0; else any = true;
-                g.rgba[n * st * st + dy * st + dx] = px;
-              }
-              if (!any) continue;
-              g.x[n] = x; g.y[n] = y;
-              g.life[n] = LIFE[0] + Math.random() * (LIFE[1] - LIFE[0]);
-              var ang = Math.random() * Math.PI * 2, rr = (5 + Math.random() * 14) * dpr;
-              g.ox[n] = Math.cos(ang) * rr; g.oy[n] = Math.sin(ang) * rr;
-              n++;
-            }
-          }
-          g.n = n;
-          return { floor: floor, full: full, spots: spots, box: box, dpr: dpr, W: W, H: H, g: g };
-        }
-
-        function ready() {
-          if (!cache || cacheWidth !== list.offsetWidth) { cache = prepare(); cacheWidth = list.offsetWidth; }
-          return cache;
-        }
-        function warm() {
-          if (busy) return;
-          var go = function () { if (!busy) { try { ready(); } catch (e) { cache = null; } } };
-          (window.requestIdleCallback || function (f) { return setTimeout(f, 200); })(go, { timeout: 1500 });
-        }
-
-        /* first grain index at or below device row y */
-        function seek(g, y) {
-          var lo = 0, hi = g.n;
-          while (lo < hi) { var mid = (lo + hi) >> 1; if (g.y[mid] < y) lo = mid + 1; else hi = mid; }
-          return lo;
-        }
-
-        function run(open) {
-          busy = true;
-          label(open);
-          var P = ready();
-          var g = P.g, dpr = P.dpr, W = P.W, H = P.H, span = P.full - P.floor;
-          var D = Math.max(620, Math.min(1000, 480 + span * 0.38));
-          list.classList.add('is-vanishing');
-          list.style.height = (open ? P.floor : P.full) + 'px';
-          list.classList.remove('is-collapsed');
-          document.documentElement.style.overflowAnchor = 'none';
-
-          /* when the line crosses each grain: line(t) runs full -> floor on collapse, floor -> full on expand */
-          var i, yl, p;
-          for (i = 0; i < g.n; i++) {
-            yl = P.box.y + g.y[i] / dpr;
-            p = Math.min(1, Math.max(0, (open ? yl - P.floor : P.full - yl) / span));
-            g.at[i] = (open ? LAG : 0) + D * unease(p);
-            g.jx[i] = 0; g.jy[i] = 0;
-          }
-          function line(t) {
-            return open ? P.floor + span * ease((t - LAG) / D) : P.full - span * ease(t / D);
-          }
-          function height(t) {
-            return open ? P.floor + span * ease(t / D) : P.floor + span * (1 - ease((t - LAG) / D));
-          }
-          function clip(ly) {
-            P.spots.forEach(function (s, k) {
-              var cut = Math.max(0, s.bottom - ly);
-              extra[k].style.clipPath = cut <= 0 ? '' : 'inset(-8px -40px ' + Math.min(cut, s.bottom - s.top + 8).toFixed(1) + 'px -40px)';
-            });
-          }
-
-          var cv = document.createElement('canvas');
-          cv.className = 'xp-dust';
-          cv.width = W; cv.height = H;
-          cv.style.left = P.box.x + 'px';
-          cv.style.top = P.box.y + 'px';
-          cv.style.width = P.box.w + 'px';
-          cv.style.height = P.box.h + 'px';
-          cv.setAttribute('aria-hidden', 'true');
-          list.appendChild(cv);
-          var ctx = cv.getContext('2d');
-          var frame = ctx.createImageData(W, H), px32 = new Uint32Array(frame.data.buffer);
-          var MARGIN = Math.ceil(40 * dpr), prevA = 0, prevB = 0;
-          clip(line(0));
-
-          var t0 = performance.now(), lastH = open ? P.floor : P.full, end = LAG + D + 20;
-          function tick(now) {
-            var t = now - t0;
-            var h = height(t), ly = line(t);
-            list.style.height = h.toFixed(2) + 'px';
-            if (!open) window.scrollBy(0, h - lastH);   /* keep the button under the cursor */
-            lastH = h;
-            clip(ly);
-
-            /* the band of grains alive now, in device rows of the canvas */
-            var yA, yB;
-            if (open) { yA = (ly - P.box.y) * dpr; yB = (line(t + LIFE[1]) - P.box.y) * dpr; }
-            else { yA = (ly - P.box.y) * dpr; yB = (line(t - LIFE[1]) - P.box.y) * dpr; }
-            var from = seek(g, yA - 2), to = seek(g, yB + 2);
-            var a0 = Math.max(0, Math.floor(Math.min(yA, prevA) - MARGIN)), b0 = Math.min(H, Math.ceil(Math.max(yB, prevB) + MARGIN));
-            if (b0 > a0) px32.fill(0, a0 * W, b0 * W);
-            var st = g.st, k, age, q, x, y, al, c, base, cx, cy;
-            for (k = from; k < to; k++) {
-              age = open ? t - (g.at[k] - g.life[k]) : t - g.at[k];
-              if (age < 0) continue;
-              q = age / g.life[k];
-              if (q >= 1) continue;
-              g.jx[k] += Math.random() > 0.5 ? 1 : -1;
-              g.jy[k] += Math.random() > 0.5 ? 1 : -1;
-              if (open) {
-                var rest = (1 - q) * (1 - q) * (1 - q);
-                x = g.x[k] + (g.ox[k] + g.jx[k] * 0.5) * rest;
-                y = g.y[k] + (g.oy[k] + g.jy[k] * 0.5) * rest;
-                al = q * q;
-              } else {
-                x = g.x[k] + g.jx[k];
-                y = g.y[k] + g.jy[k];
-                al = 1 - q;
-              }
-              x = Math.round(x); y = Math.round(y);
-              if (x < 0 || y < a0 || x + st > W || y + st > b0) continue;
-              base = k * st * st;
-              for (cy = 0; cy < st; cy++) for (cx = 0; cx < st; cx++) {
-                c = g.rgba[base + cy * st + cx];
-                if (c) px32[(y + cy) * W + x + cx] = (c & 0x00ffffff) | ((((c >>> 24) * al) & 255) << 24);
-              }
-            }
-            if (b0 > a0) ctx.putImageData(frame, 0, 0, 0, a0, W, b0 - a0);
-            prevA = yA; prevB = yB;
-
-            if (t < end) { requestAnimationFrame(tick); return; }
-            cv.remove();
-            extra.forEach(function (row) { row.style.clipPath = ''; });
-            if (!open) list.classList.add('is-collapsed');
-            list.classList.remove('is-vanishing');
-            list.style.height = '';
-            document.documentElement.style.overflowAnchor = '';
-            busy = false;
-          }
-          requestAnimationFrame(tick);
-        }
-
-        list.classList.add('is-collapsed');
-        label(false);
-        btn.hidden = false;
-        btn.addEventListener('click', function () {
-          if (busy) return;
-          var open = btn.getAttribute('aria-expanded') !== 'true';
-          if (still.matches || !window.requestAnimationFrame) { label(open); list.classList.toggle('is-collapsed', !open); return; }
-          run(open);
-        });
-
-        /* paint ahead: once fonts and the hidden logos are in, and again when the width or ink changes */
-        extra.forEach(function (row) { var img = row.querySelector('.xp-logo img'); if (img) img.loading = 'eager'; });
-        function warmSoon() { cache = null; warm(); }
-        window.addEventListener('load', function () {
-          var imgs = extra.map(function (row) { var img = row.querySelector('.xp-logo img'); return img && img.decode ? img.decode().catch(function () {}) : null; }).filter(Boolean);
-          Promise.all([document.fonts ? document.fonts.ready : null].concat(imgs)).then(warm);
-        });
-        var resizeTimer = 0;
-        window.addEventListener('resize', function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(warmSoon, 250); });
-        new MutationObserver(warmSoon).observe(document.documentElement, { attributes: true, attributeFilter: ['data-ink'] });
-      })();
-      </script>
-    </section>
-
-
-  </main>
-
-  <!-- telegram request — a small transparent panel, opened from the socials row -->
-  <div class="tg-pop" id="tgPop" hidden>
-    <div class="tg-card" role="dialog" aria-modal="true" aria-labelledby="tgTitle">
-      <button class="tg-x" id="tgClose" type="button" aria-label="Close">&times;</button>
-      <p class="tg-title" id="tgTitle">telegram channel</p>
-      <form id="tgForm" novalidate>
-        <input id="tgName" name="name" type="text" placeholder="name" autocomplete="name" maxlength="80" required>
-        <input id="tgEmail" name="email" type="text" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="email" autocomplete="email" maxlength="120" required>
-        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="tg-send" type="submit">request</button>
-        <p class="tg-msg" id="tgMsg" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-
-  <script>
-  /* SMOOTH INPUT — vanilla port of skiper106: hide the native caret, measure the
-     text before the caret with a hidden span, spring a drawn bar to that x. */
-  (function () {
-    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var K = 500, C = 30, M = 0.5;
-
-    document.querySelectorAll('.tg-card input:not(.hp)').forEach(function (input) {
-      var wrap = document.createElement('span');
-      wrap.className = 'si';
-      input.parentNode.insertBefore(wrap, input);
-      wrap.appendChild(input);
-      var caret = document.createElement('span');
-      caret.className = 'si-caret';
-      caret.setAttribute('aria-hidden', 'true');
-      var meas = document.createElement('span');
-      meas.className = 'si-measure';
-      meas.setAttribute('aria-hidden', 'true');
-      wrap.appendChild(caret);
-      wrap.appendChild(meas);
-
-      var x = 0, v = 0, target = 0, raf = 0, last = 0, placed = false;
-
-      function step(t) {
-        var dt = Math.min((t - last) / 1000, 1 / 30);
-        last = t;
-        v += ((-K * (x - target) - C * v) / M) * dt;
-        x += v * dt;
-        if (Math.abs(x - target) < 0.05 && Math.abs(v) < 0.5) {
-          x = target; v = 0; raf = 0;
-          caret.classList.remove('moving');
-        } else {
-          raf = requestAnimationFrame(step);
-        }
-        caret.style.transform = 'translateX(' + x + 'px)';
-      }
-
-      function prefix(text) {
-        var cs = getComputedStyle(input);
-        meas.style.font = cs.font;
-        meas.style.letterSpacing = cs.letterSpacing;
-        meas.style.fontVariantCaps = cs.fontVariantCaps;
-        meas.textContent = text;
-        return (text ? meas.offsetWidth : 0) + (parseFloat(cs.paddingLeft) || 0);
-      }
-
-      function update() {
-        if (document.activeElement !== input) return;
-        var a = input.selectionStart || 0, b = input.selectionEnd || 0;
-        var i = a === b ? a : (input.selectionDirection === 'backward' ? a : b);
-        var abs = prefix(input.value.slice(0, i));
-        var cs = getComputedStyle(input);
-        var pr = parseFloat(cs.paddingRight) || 0;
-        var right = input.scrollLeft + input.clientWidth - pr;
-        if (abs > right) input.scrollLeft = abs - input.clientWidth + pr;
-        else if (abs < input.scrollLeft) input.scrollLeft = Math.max(0, abs - (parseFloat(cs.paddingLeft) || 0));
-        var pos = Math.min(abs - input.scrollLeft - 0.5, input.clientWidth - pr);
-        caret.classList.toggle('on', a === b);
-        if (!placed || reduce) {
-          placed = true;
-          x = target = pos; v = 0;
-          caret.style.transform = 'translateX(' + x + 'px)';
-          return;
-        }
-        if (pos === target) return;
-        target = pos;
-        caret.classList.add('moving');
-        if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); }
-      }
-
-      function later() { requestAnimationFrame(update); }
-      input.addEventListener('input', later);
-      input.addEventListener('focus', function () { placed = false; later(); });
-      input.addEventListener('scroll', update);
-      input.addEventListener('blur', function () { caret.classList.remove('on', 'moving'); });
-      document.addEventListener('selectionchange', function () { if (document.activeElement === input) later(); });
-      if (document.fonts) document.fonts.ready.then(update);
-      if (input.form) input.form.addEventListener('reset', later);
-    });
-  })();
-  </script>
-
-  <script>
-  /* TELEGRAM REQUEST — the link opens a small transparent panel; submitting it
-     POSTs to Husan's own defex backend (/ping/, locked to this origin), which
-     emails him through Resend. Only a real send reports success; anything else
-     falls back to a pre-filled mail carrying the same two fields. */
-  (function () {
-    var ENDPOINT = 'https://defexrobotics.com/ping/';
-    var TO = 'husanmavlonov79@gmail.com';
-
-    var link  = document.getElementById('tgRequest');
-    var pop   = document.getElementById('tgPop');
-    var card  = pop && pop.querySelector('.tg-card');
-    var form  = document.getElementById('tgForm');
-    var msg   = document.getElementById('tgMsg');
-    var close = document.getElementById('tgClose');
-    if (!link || !pop || !form) return;
-
-    function say(text, ok) {
-      msg.textContent = text;
-      msg.className = 'tg-msg' + (ok ? ' ok' : '');
+<h2>Profiles</h2>
+<p><a href="mailto:husanmavlonov79@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/husan-mavlonov" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://x.com/MavlonovHusan" target="_blank" rel="noopener noreferrer">X</a> · <a href="https://www.instagram.com/mavhusan/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://github.com/PeterVanPercson" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://t.me/husanmd" target="_blank" rel="noopener noreferrer">Telegram</a> · <a id="tgRequest" href="#tg-request" aria-expanded="false" aria-controls="tgForm">Telegram channel</a> (request to join, 1,500+ engineers).</p>
+<form id="tgForm" hidden novalidate>
+<input id="tgName" name="name" type="text" placeholder="Name" autocomplete="name" maxlength="80" required>
+<input id="tgEmail" name="email" type="text" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="Email" autocomplete="email" maxlength="120" required>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Request</button>
+<span id="tgMsg" role="status" aria-live="polite"></span>
+</form>
+<script>
+(function () {
+  var ENDPOINT = 'https://defexrobotics.com/ping/';
+  var TO = 'husanmavlonov79@gmail.com';
+  var link = document.getElementById('tgRequest');
+  var form = document.getElementById('tgForm');
+  var msg = document.getElementById('tgMsg');
+  if (!link || !form) return;
+  function say(t) { msg.textContent = t; }
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    form.hidden = !form.hidden;
+    link.setAttribute('aria-expanded', String(!form.hidden));
+    if (!form.hidden) { say(''); document.getElementById('tgName').focus(); }
+  });
+  function mailFallback(name, email) {
+    window.location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('request to join channel') +
+      '&body=' + encodeURIComponent('request to join channel\n\nname: ' + name + '\nemail: ' + email + '\n');
+    say('Opening your mail…');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim(), email = form.email.value.trim();
+    if (!name) { say('Name?'); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Real email?'); return; }
+    if (window.goatcounter && window.goatcounter.count) {
+      try { window.goatcounter.count({ path: 'telegram-request', title: 'Telegram join request', event: true }); } catch (e2) {}
     }
-    function open() {
-      pop.hidden = false;
-      link.setAttribute('aria-expanded', 'true');
-      say('', false);
-      document.getElementById('tgName').focus();
-    }
-    function shut() {
-      pop.hidden = true;
-      link.setAttribute('aria-expanded', 'false');
-      link.focus();
-    }
-
-    link.addEventListener('click', function (e) { e.preventDefault(); open(); });
-    close.addEventListener('click', shut);
-    pop.addEventListener('mousedown', function (e) { if (!card.contains(e.target)) shut(); });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !pop.hidden) shut();
-    });
-
-    function mailFallback(name, email) {
-      window.location.href = 'mailto:' + TO +
-        '?subject=' + encodeURIComponent('request to join channel') +
-        '&body=' + encodeURIComponent('request to join channel\n\nname: ' + name + '\nemail: ' + email + '\n');
-      say('opening your mail…', true);
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var name  = form.name.value.trim();
-      var email = form.email.value.trim();
-      if (!name) { say('name?', false); return; }
-      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('real email?', false); return; }
-
-      if (window.goatcounter && window.goatcounter.count) {
-        try { window.goatcounter.count({ path: 'telegram-request', title: 'Telegram join request', event: true }); } catch (e2) {}
-      }
-
-      say('sending…', false);
-      fetch(ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: name, email: email, website: form.website.value })
-      }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (d) {
-          // `sent` is the mail actually leaving, not just the request being accepted
-          if (d && d.sent) {
-            form.reset();
-            say('sent — he\'ll add you.', true);
-            setTimeout(shut, 1400);
-          } else {
-            mailFallback(name, email);
-          }
-        })
-        .catch(function () { mailFallback(name, email); });
-    });
-  })();
-  </script>
-
-  <script>/* ORIGIN FILL — see the .ob rules */
-  (function () {
-    var targets = [];
-    document.querySelectorAll('.xp-row').forEach(function (row) {
-      var link = row.querySelector('.xp-name a');
-      if (!link) return;
-      row.classList.add('ul-row');
-      row.addEventListener('click', function (e) { if (!e.target.closest('a, button')) link.click(); });
-    });
-    document.querySelectorAll('.xp-more').forEach(function (el) {
-      el.classList.add('ob');
-      targets.push(el);
-    });
-    document.querySelectorAll('.section-label').forEach(function (el) {
-      el.classList.add('ob', 'ob--ink');
-      targets.push(el);
-    });
-
-    function cover(w, h, x, y) {
-      return Math.ceil(2 * Math.max(Math.hypot(x, y), Math.hypot(w - x, y), Math.hypot(x, h - y), Math.hypot(w - x, h - y)));
-    }
-
-    targets.forEach(function (el) {
-      var box = document.createElement('span');
-      var disc = document.createElement('span');
-      box.className = 'ob-fill';
-      box.setAttribute('aria-hidden', 'true');
-      disc.className = 'ob-disc';
-      box.appendChild(disc);
-      el.insertBefore(box, el.firstChild);
-
-      function place(cx, cy) {
-        var r = box.getBoundingClientRect();
-        var x = cx == null ? r.width / 2 : Math.min(Math.max(cx - r.left, 0), r.width);
-        var y = cy == null ? r.height / 2 : Math.min(Math.max(cy - r.top, 0), r.height);
-        var d = cover(r.width, r.height, x, y);
-        disc.style.left = x + 'px';
-        disc.style.top = y + 'px';
-        disc.style.width = disc.style.height = d + 'px';
-      }
-      function light(cx, cy) { place(cx, cy); el.classList.add('is-lit'); }
-      function drain(cx, cy) { if (cx != null) place(cx, cy); el.classList.remove('is-lit', 'is-pressed'); }
-
-      el.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') light(e.clientX, e.clientY); });
-      el.addEventListener('pointerleave', function (e) { drain(e.clientX, e.clientY); });
-      el.addEventListener('pointerdown', function (e) {
-        if (e.button !== 0) return;
-        light(e.clientX, e.clientY);
-        el.classList.add('is-pressed');
-      });
-      el.addEventListener('pointerup', function (e) {
-        el.classList.remove('is-pressed');
-        if (e.pointerType === 'touch') setTimeout(function () { drain(); }, 420);
-      });
-      el.addEventListener('pointercancel', function () { drain(); });
-      el.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) light(); });
-      el.addEventListener('focusout', function () { drain(); });
-    });
-  })();
-  </script>
-
-  <script data-goatcounter="https://analyze.goatcounter.com/count"
-          async src="//gc.zgo.at/count.js"></script>
-  <script src="/smooth.js?v=1" defer></script>
-  <script src="/ink.js?v=1" defer></script>
+    say('Sending…');
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, email: email, website: form.website.value }) })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.sent) { form.reset(); say('Sent. He will add you.'); } else { mailFallback(name, email); } })
+      .catch(function () { mailFallback(name, email); });
+  });
+})();
+</script>
+<script data-goatcounter="https://analyze.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
