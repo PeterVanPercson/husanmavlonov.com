@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <script>try{if(localStorage.getItem("hm-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Husan Mavlonov</title>
   <meta name="description" content="Husan Mavlonov — co-founder &amp; CEO of Defex Robotics. Ex-researcher at the University of Michigan and Shanghai Jiao Tong University. Building industrial robots for connectors in San Francisco." />
@@ -11,7 +12,7 @@
   <link rel="alternate" hreflang="x-default" href="https://husanmavlonov.com/" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="color-scheme" content="light" />
+  <meta name="color-scheme" content="light dark" />
   <meta name="author" content="Husan Mavlonov" />
   <meta name="keywords" content="Husan Mavlonov, Хусан Мавлонов, Xusan Mavlonov, defex, BuildCored, Tashkent, industrial robots, connector robots, edge AI, computer vision, NVIDIA Jetson, Defex Robotics, Non-Trivial Fellow, Хусан Мавлонов Defex, Хусан Мавлонов робототехника, Ҳусан Мавлонов" />
   <meta property="og:title" content="Husan Mavlonov" />
@@ -239,10 +240,19 @@ ul li{margin-bottom:.4em}
 img.headshot{float:right;width:130px;height:130px;margin:0 0 .5em 1em}
 #tgForm input,#tgForm button{font:inherit}
 #tgForm .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-@media (max-width:600px){body{font-size:15px}img.headshot{float:none;margin:0 0 1em;display:block}}
+html[data-theme=dark]{background:#000;color-scheme:dark}
+html[data-theme=dark] body{color:#ddd}
+html[data-theme=dark] a{color:#8ab4f8}
+html[data-theme=dark] a:visited{color:#c58af9}
+.theme{position:fixed;top:14px;right:14px;width:28px;height:28px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.theme::before{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.theme{color:#333}html[data-theme=dark] .theme{color:#ddd}
+.theme:focus-visible{outline:2px solid #8ab4f8;outline-offset:2px;border-radius:50%}
+@media (max-width:600px){body{font-size:15px}.theme{position:absolute}img.headshot{float:none;margin:0 0 1em;display:block}}
 </style>
 </head>
 <body>
+<button class="theme" id="theme" type="button" aria-label="Switch to dark background" aria-pressed="false"></button>
 <img class="headshot" src="/headshot.jpg" alt="Husan Mavlonov" width="240" height="240" decoding="async">
 <h1>Husan Mavlonov</h1>
 <p>Husan Mavlonov is an Uzbek entrepreneur and researcher based in San Francisco. He is the co-founder and CEO of <a href="https://defexrobotics.com/" target="_blank" rel="noopener noreferrer">Defex Robotics</a> (YC W27), which builds industrial robots for connectors. He started the company with his twin brother, Hasan Mavlonov, its CTO.</p>
@@ -351,6 +361,19 @@ img.headshot{float:right;width:130px;height:130px;margin:0 0 .5em 1em}
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) { if (d && d.sent) { form.reset(); say('Sent. He will add you.'); } else { mailFallback(name, email); } })
       .catch(function () { mailFallback(name, email); });
+  });
+})();
+</script>
+<script>
+(function () {
+  var b = document.getElementById('theme'), r = document.documentElement;
+  function sync() { var d = r.getAttribute('data-theme') === 'dark'; b.setAttribute('aria-pressed', String(d)); b.setAttribute('aria-label', d ? 'Switch to white background' : 'Switch to dark background'); }
+  sync();
+  b.addEventListener('click', function () {
+    var d = r.getAttribute('data-theme') !== 'dark';
+    if (d) r.setAttribute('data-theme', 'dark'); else r.removeAttribute('data-theme');
+    try { localStorage.setItem('hm-theme', d ? 'dark' : 'light'); } catch (e) {}
+    sync();
   });
 })();
 </script>
