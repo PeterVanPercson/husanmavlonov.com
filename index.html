@@ -385,7 +385,7 @@ h3{margin:1em 0 .3em;font-size:1em;font-weight:normal}
   function fits() { return last.getBoundingClientRect().bottom + window.scrollY + (parseFloat(getComputedStyle(body).marginBottom) || 0) <= window.innerHeight; }
   function fit() {
     if (!last || document.querySelector('.fold.open')) return;
-    var lo = 11.5, hi = 24;
+    var lo = 11.5, hi = 15;
     body.style.fontSize = hi + 'px';
     if (fits()) return;
     for (var i = 0; i < 14; i++) {
