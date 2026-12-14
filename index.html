@@ -241,8 +241,6 @@ ul{margin:.4em 0}
 h2{margin:1.4em 0 .35em;font-size:1em}
 ul li{margin-bottom:.2em}
 img.headshot{float:right;width:9.3em;height:9.3em;margin:0 0 .5em 1em}
-#tgForm input,#tgForm button{font:inherit}
-#tgForm .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 a{color:#00e}a:visited{color:#551a8b}
 html[data-theme=dark]{background:#000;color-scheme:dark}
 html[data-theme=dark] body{color:#fff;background:#000}
@@ -330,51 +328,8 @@ h3{margin:1em 0 .3em;font-size:1em;font-weight:normal}
 </div>
 
 <h2>Profiles</h2>
-<p id="profiles"><a href="mailto:husanmavlonov79@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/husan-mavlonov" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://x.com/MavlonovHusan" target="_blank" rel="noopener noreferrer">X</a> · <a href="https://www.instagram.com/mavhusan/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://github.com/PeterVanPercson" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://t.me/husanmd" target="_blank" rel="noopener noreferrer">Telegram</a> · <a id="tgRequest" href="#tg-request" aria-expanded="false" aria-controls="tgForm">Telegram channel</a> (request to join, 1,500+ engineers).</p>
-<form id="tgForm" hidden novalidate>
-<input id="tgName" name="name" type="text" placeholder="Name" autocomplete="name" maxlength="80" required>
-<input id="tgEmail" name="email" type="text" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="Email" autocomplete="email" maxlength="120" required>
-<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button type="submit">Request</button>
-<span id="tgMsg" role="status" aria-live="polite"></span>
-</form>
-<script>
-(function () {
-  var ENDPOINT = 'https://defexrobotics.com/ping/';
-  var TO = 'husanmavlonov79@gmail.com';
-  var link = document.getElementById('tgRequest');
-  var form = document.getElementById('tgForm');
-  var msg = document.getElementById('tgMsg');
-  if (!link || !form) return;
-  function say(t) { msg.textContent = t; }
-  link.addEventListener('click', function (e) {
-    e.preventDefault();
-    form.hidden = !form.hidden;
-    link.setAttribute('aria-expanded', String(!form.hidden));
-    if (!form.hidden) { say(''); document.getElementById('tgName').focus(); }
-  });
-  function mailFallback(name, email) {
-    window.location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('request to join channel') +
-      '&body=' + encodeURIComponent('request to join channel\n\nname: ' + name + '\nemail: ' + email + '\n');
-    say('Opening your mail…');
-  }
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = form.name.value.trim(), email = form.email.value.trim();
-    if (!name) { say('Name?'); return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Real email?'); return; }
-    if (window.goatcounter && window.goatcounter.count) {
-      try { window.goatcounter.count({ path: 'telegram-request', title: 'Telegram join request', event: true }); } catch (e2) {}
-    }
-    say('Sending…');
-    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: name, email: email, website: form.website.value }) })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { if (d && d.sent) { form.reset(); say('Sent. He will add you.'); } else { mailFallback(name, email); } })
-      .catch(function () { mailFallback(name, email); });
-  });
-})();
-</script>
+<p id="profiles"><a href="mailto:husanmavlonov79@gmail.com">Email</a> · <a href="https://x.com/MavlonovHusan" target="_blank" rel="noopener noreferrer">X</a></p>
+
 <script>
 (function () {
   var b = document.getElementById('theme'), r = document.documentElement;
