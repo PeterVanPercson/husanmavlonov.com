@@ -1,13 +1,13 @@
 <!-- LIVE at github.com/PeterVanPercson — the profile repo (PeterVanPercson/PeterVanPercson) is the
      source of truth now; this is a synced copy kept next to the site. Edit there, not here. -->
 
-Co-founder & CEO of **[defex](https://defexrobotics.com)** — industrial robots for connectors — from **[powell.st](https://powell.st)**, San Francisco. Co-founder of **[BuildCored](https://buildcored.com)** (1,500+ builders). Dropout of the UM–SJTU Joint Institute.
+Co-founder of **[defex](https://defexrobotics.com)** — industrial robots for connectors — from **[powell.st](https://powell.st)**, San Francisco. Co-founder of **[BuildCored](https://buildcored.com)** (1,500+ builders). Dropout of the UM–SJTU Joint Institute.
 
 ## What I'm Building
 
 | Since | Where | What | |
 |---|---|---|---|
-| May 2026 | **[defex](https://defexrobotics.com)** | Co-founder & CEO · industrial robots for connectors: the robot plugs each connector in and checks every connection | San Francisco |
+| May 2026 | **[defex](https://defexrobotics.com)** | Co-founder · industrial robots for connectors: the robot plugs each connector in and checks every connection | San Francisco |
 | 2026 | **[BuildCored](https://buildcored.com)** | Co-founder · community of 1,500+ AI & hardware builders · funded by Uzbekistan's Youth Affairs Agency · home of Orcas | Shanghai · Tashkent |
 
 ## Tech Stack
